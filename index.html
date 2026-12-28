@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141724">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23b43c28'/%3E%3Cpath d='M4 5h24M16 5v22M5 27V11h22v16h-4M9 15l4 2m-4 3l4 2m6-7l4 2m-4 3l4 2' fill='none' stroke='white' stroke-width='1.8'/%3E%3C/svg%3E">
+<title>Ameagari · 雨上がり</title>
+<link rel="canonical" href="https://rosereaver92.github.io/Ameagari/">
+<meta name="description" content="Walk through a Japanese neighbourhood at dusk, just after a summer shower. Explore on foot or take the guided walk in your browser.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ameagari · A walk after the rain">
+<meta property="og:description" content="Walk through a Japanese neighbourhood at dusk, just after a summer shower. Explore on foot or take the guided walk in your browser.">
+<meta property="og:url" content="https://rosereaver92.github.io/Ameagari/">
+<meta property="og:image" content="https://rosereaver92.github.io/Ameagari/preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A pink sky, glowing windows and a pair of headlights reflected in a rain-soaked Japanese lane.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="script" href="./app.js">
+<link rel="preload" as="image" href="./preview.jpg">
+<style>
+:root{--ink:#f7f5eb;--soft:#cbcdd2;--gutter:clamp(18px,3vw,58px);--edge:rgba(255,255,255,.21);--base:rgba(12,15,23,.51);--amber:#f6cb94;--jp:"Yu Mincho","Hiragino Mincho ProN","MS PMincho","Yu Gothic",serif;color-scheme:dark;font:14px/1.45 "Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;color:var(--ink);background:#121829;overscroll-behavior:none;user-select:none;overflow:hidden}
+body,html,#scene{height:100%;width:100%}
+button,select,input{font:inherit;color:inherit;accent-color:var(--amber)}
+button,select{cursor:pointer}
+button{border:none;background:none;display:inline-flex;align-items:center;justify-content:center;padding:0;gap:8px;touch-action:manipulation}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #ffcf95;outline-offset:4px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[data-show=no],[hidden]{display:none!important}
+#scene{position:fixed;inset:0;display:block;touch-action:none;cursor:grab;outline:0}
+#scene:active{cursor:grabbing}
+#hud{position:fixed;inset:0;pointer-events:none;transition:opacity .45s}
+#hud::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(6,9,16,.47),transparent min(22vh,160px))}
+#hud button,#hud input,#hud select,#hud #panel{pointer-events:auto}
+#hud.away:not(:focus-within),body.clean #hud,body.clean #notice,body.clean #stick{opacity:0}
+#hud.away:not(:focus-within) *,body.clean #hud *{pointer-events:none}
+#tools{position:absolute;top:max(env(safe-area-inset-top),calc(var(--gutter)*.78));right:max(env(safe-area-inset-right),var(--gutter));display:flex;gap:8px;align-items:center}
+.round,.pill{background:var(--base);backdrop-filter:blur(16px);border:1px solid var(--edge);text-shadow:0 1px 5px #12151b44;box-shadow:0 2px 9px #0f14181c;transition:background .15s,transform .15s}
+.round{width:40px;height:40px;border-radius:50%}
+.round:hover,.round[aria-expanded=true],.pill:hover{background:#242630d9}
+.round:active,.pill:active{transform:scale(.94)}
+#bottom{position:absolute;bottom:max(calc(env(safe-area-inset-bottom) + 10px),calc(var(--gutter)*.86));left:max(env(safe-area-inset-left),var(--gutter));right:max(env(safe-area-inset-right),var(--gutter));display:flex;align-items:center;gap:clamp(16px,2.4vw,36px);text-shadow:0 2px 16px #020712aa}
+.brand{display:flex;align-items:center;gap:14px}
+.seal{width:35px;height:39px;background:#ae3928;display:block;border-radius:3px;padding:2px;box-shadow:0 2px 6px #0001;transform:rotate(-2deg)}
+.seal svg{width:100%;height:100%;stroke-width:1.68;color:#ffe9cf}
+.brand strong{display:block;font:normal 30px/.97 Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+.brand small{display:flex;align-items:center;gap:9px;font-size:10px;font-weight:550;letter-spacing:.16em;margin-top:8px;opacity:.88;line-height:1.3}
+.brand small b{font:normal 11px/1.2 var(--jp);letter-spacing:.13em}
+.brand small i{display:block;width:2px;height:2px;background:#fff;border-radius:50%}
+#actions{margin-left:auto;display:flex;align-items:center;gap:24px}
+.hint{display:flex;gap:8px;align-items:center;font-size:12px;font-weight:500;letter-spacing:.015em}
+.keys{display:flex;gap:3px}
+kbd{display:inline-flex;align-items:center;justify-content:center;font:500 10px/1 system-ui;min-width:21px;height:22px;border-radius:4px;border:1px solid #ffffff85;background:#0a0c1266;padding:0 5px;color:#f5f5f2}
+.pill{border-radius:24px;height:43px;padding:0 18px;font-size:13px;font-weight:530;letter-spacing:.015em;gap:9px}
+.pill svg{width:15px;height:15px}
+.pill[aria-pressed=true]{color:var(--amber)}
+#panel{position:absolute;top:calc(max(env(safe-area-inset-top),var(--gutter)*.78) + 53px);right:max(env(safe-area-inset-right),var(--gutter));background:rgba(17,21,29,.92);backdrop-filter:blur(25px);border:1px solid var(--edge);border-radius:17px;width:min(351px,calc(100vw - 32px));max-height:calc(100dvh - 112px);overflow-y:auto;box-shadow:0 16px 70px #08080b66;z-index:5;padding:20px 21px}
+h1,h2,p{margin:0}
+#panel header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+h2{font:normal 24px/1.4 Georgia,serif}
+#panel header button{width:30px;height:30px;border-radius:50%}
+#panel header button:hover{background:#ffffff1a}
+.line{display:flex;justify-content:space-between;align-items:center;min-height:37px;font-size:13px;gap:12px}
+#panel select{background:#ffffff0b;border:1px solid var(--edge);padding:4px 7px;border-radius:6px;max-width:60%}
+option{background:#232630}
+#panel input[type=range]{width:100%;display:block;margin:2px 0 10px}
+#panel input[type=checkbox]{width:16px;height:16px}
+#panel hr{border:0;border-bottom:1px solid #ffffff24;margin:14px 0}
+#panel .desc{font-size:12px;line-height:1.65;color:var(--soft)}
+#panel .desc strong{font-weight:550;color:white}
+#panel .actions{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:17px}
+#panel .actions button{height:35px;border-radius:8px;padding:0 10px;font-size:12px;flex:1;background:#ffffff0d;border:1px solid #ffffff17}
+#panel .actions button:hover{background:#ffffff1b}
+#notice{position:fixed;left:50%;bottom:16%;transform:translateX(-50%);pointer-events:none;padding:9px 16px;text-align:center;border-radius:22px;background:#0e101bd9;transition:opacity .2s;opacity:0;font-size:13px;white-space:nowrap;max-width:100%}
+#notice.show{opacity:1}
+@media (prefers-reduced-motion:reduce){#hud,#notice,#loader{transition:none!important}}
+@media (max-width:360px){#bottom .brand{gap:7px}#bottom .brand strong{font-size:23px}#notice{white-space:normal;width:max-content;max-width:94vw}}
+#stick{position:fixed;border-radius:50%;width:102px;height:102px;margin:-51px;border:1px solid #ffffff8a;pointer-events:none;background:#12172133}
+#stick span{position:absolute;left:32px;top:32px;background:#fdfbf1ca;border-radius:50%;width:36px;height:36px}
+#loader{position:fixed;inset:0;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 42% 100%,#6e4845 0,#352d3e 25%,#202334 54%,#121b2c 80%);transition:opacity .64s}
+#loader section{position:relative;text-align:center;padding:24px;width:min(100%,520px)}
+#loader h1{font:normal clamp(40px,6vw,65px)/1.2 Georgia,serif;letter-spacing:-.035em}
+#loader .jp{font:500 17px/1.2 var(--jp);letter-spacing:.42em;margin:19px auto 0;color:#ffe5bd}
+#loader progress{width:min(235px,72vw);height:2px;appearance:none;border:0;margin:57px 0 0;background:#ffffff29;accent-color:#ffe4bc}
+progress::-webkit-progress-bar{background:transparent}
+progress::-webkit-progress-value{background:#ffe5bd;transition:width .34s}
+#loader span{display:block;letter-spacing:.16em;font-size:10px;text-transform:uppercase;opacity:.79;margin-top:12px}
+#loadError{white-space:pre-line;text-align:center;line-height:1.6;margin:26px 0 15px;overflow-wrap:anywhere}
+#loader.done{opacity:0;pointer-events:none}
+.touch{display:none}
+@media(max-width:820px){.dragHint{display:none}}
+@media(max-width:640px){.keysHint{display:none}}
+@media (pointer:coarse){.keysHint,.dragHint{display:none}.touch{display:flex}.round{width:41px;height:41px}.brand strong{font-size:26px}.brand small{font-size:9px}.brand{gap:10px}.seal{width:30px;height:35px}#actions{gap:12px}}
+@media(max-width:640px){.touch{display:none}.pill{height:40px;font-size:12px;padding:0 14px}#tools{top:calc(env(safe-area-inset-top) + 15px);gap:6px}#panel{top:calc(env(safe-area-inset-top) + 68px)}}
+@media(max-height:500px){#tools{top:12px}#panel{top:60px;max-height:calc(100dvh - 72px)}#bottom{bottom:15px}.hint{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#loader{background:linear-gradient(180deg,#10132399,#0f111cd4 52%,#0d1221ab),url("./preview.jpg") center / cover no-repeat #101524}
+#loader section{text-shadow:0 2px 15px #000}
+#loader span{letter-spacing:.12em;opacity:.92}
+#loader #gallery{display:block;margin:20px auto;color:#ffdfb9;text-underline-offset:4px;font-size:14px}
+#retry[hidden]+#gallery{display:none}
+#loader:has(#retry:not([hidden])){overflow:auto}
+</style>
+<!-- Three.js
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+-->
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true">
+<defs>
+<symbol id="stamp" viewBox="0 0 32 36"><path d="M4 6q14 .5 24-.1M16 6l-.2 24M4.6 30l.2-17.7 22.5-.4.4 17.7-4.1-.6M8.2 16.8l4 2.8m-4.3 2.9l4.4 3.2m7-8.8 4 2.8m-4 3.1 4.1 3"/></symbol>
+<symbol id="fullscreen" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+<symbol id="exitFull" viewBox="0 0 24 24"><path d="M9 4v5H4m11-5v5h5M4 15h5v5m11-5h-5v5"/></symbol>
+<symbol id="settings" viewBox="0 0 24 24"><path d="M3 6h3m5 0h10M3 12h10m5 0h3M3 18h5m5 0h8"/><circle cx="8.5" cy="6" r="2.1"/><circle cx="15.5" cy="12" r="2.1"/><circle cx="10.5" cy="18" r="2.1"/></symbol>
+<symbol id="photo" viewBox="0 0 24 24"><path d="M4 7.5h3l1.8-3h6.4l1.8 3h3c1.1 0 2 .9 2 2v8.4c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V9.5c0-1.1.9-2 2-2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 9l5.5 6M16 15l5.5-6"/></symbol>
+<symbol id="unmuted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zM16 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4.3a.8.8 0 0 1 1.15-.72L20 11.32a.8.8 0 0 1 0 1.36L7.15 20.42A.8.8 0 0 1 6 19.7Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></symbol>
+<symbol id="mouse" viewBox="0 0 24 24"><rect x="5.6" y="2.5" width="12.8" height="19" rx="6.4"/><path d="M12 7v3"/></symbol>
+</defs>
+</svg>
+<canvas id="scene" tabindex="0" aria-label="A three-dimensional residential lane at dusk. Use W A S D to walk. Drag to look around or press Space for a guided walk."></canvas>
+<main id="hud" hidden>
+  <div id="tools">
+    <button id="sound" class="round" title="Enable sound (M)" aria-label="Enable sound" aria-pressed="false"><svg><use href="#muted"/></svg></button>
+    <button id="photoButton" class="round" title="Save a photo (P)" aria-label="Save a photo"><svg><use href="#photo"/></svg></button>
+    <button id="adjust" class="round" title="Camera and controls (C)" aria-expanded="false" aria-controls="panel" aria-label="Camera and controls"><svg><use href="#settings"/></svg></button>
+    <button id="expand" class="round" title="Full screen (F)" aria-label="Full screen"><svg><use href="#fullscreen"/></svg></button>
+  </div>
+  <div id="bottom">
+    <div class="brand"><div class="seal" aria-hidden="true"><svg><use href="#stamp"/></svg></div>
+      <div><strong>Ameagari</strong><small><b lang="ja">若葉二丁目</b><i></i>18:42</small></div>
+    </div>
+    <div id="actions">
+      <span class="hint keysHint"><span class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>Walk</span>
+      <span class="hint dragHint"><svg><use href="#mouse"/></svg>Drag to look</span>
+      <span class="hint touch">Left side to walk · Right side to look</span>
+      <button id="guide" title="Auto walk (Space)" class="pill" aria-pressed="false"><svg><use href="#play"/></svg><span>Auto walk</span></button>
+    </div>
+  </div>
+  <aside id="panel" aria-label="Camera and controls" hidden>
+    <header><h2>Camera &amp; controls</h2><button id="close" aria-label="Close settings"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header>
+    <label class="line">Quality<select id="quality"><option value="eco">Performance</option><option value="balanced">Balanced</option><option value="high" selected>High</option><option value="ultra">Ultra</option></select></label>
+    <label class="line">Lens<select id="lens"><option value="0" selected>Wide body camera</option><option value="30">30 mm · Street</option><option value="50">50 mm · Detail</option></select></label>
+    <label class="line" for="bias">Exposure <output id="biasLabel">0.0 EV</output></label>
+    <input id="bias" type="range" min="-1.5" max="1.5" step=".1" value="0">
+    <label class="line">Auto exposure<input type="checkbox" id="automatic" checked></label>
+    <label class="line">Steady camera<input type="checkbox" id="steady"></label>
+    <label class="line">Film grain<input type="checkbox" id="grain" checked></label>
+    <label class="line">Wet asphalt<input type="checkbox" id="wet" checked></label>
+    <label class="line">Indirect bounce light<input type="checkbox" id="bounce" checked></label>
+    <hr>
+    <p class="desc"><strong>Drag</strong> to look around, or click the scene for mouse look. Press <strong>Esc</strong> to release the mouse. On touchscreens, slide on the left to walk and on the right to look.</p>
+    <p class="desc" style="margin-top:8px"><strong>WASD</strong> to walk, <strong>Shift</strong> to hurry, arrows to look. <strong>Space</strong> toggles auto walk. <strong>T</strong> turns around. <strong>H</strong> hides or restores controls.</p>
+    <div class="actions"><button id="reverse">Turn around</button><button id="home">Back to start</button></div>
+  </aside>
+</main>
+<div id="stick" hidden><span></span></div>
+<div id="notice" role="status" aria-live="polite"></div>
+<noscript><p style="position:fixed;z-index:10;inset:1rem;text-align:center">Please enable JavaScript in a WebGL 2 browser to walk the lane.</p></noscript>
+<div id="loader">
+  <section>
+    <h1>Ameagari</h1>
+    <p class="jp" lang="ja">雨上がり</p>
+    <progress id="progress" max="1" value=".04" aria-label="Preparing street"></progress>
+    <span id="status">Loading the street · 19 MB</span>
+    <div id="loadError" role="alert" hidden></div>
+    <button id="retry" class="pill" hidden>Try again</button>
+    <a id="gallery" href="./Light-study.html">View the stills and lighting study</a>
+  </section>
+</div>
+<script>
+(() => {
+  const status=document.getElementById('status'), bar=document.getElementById('progress');
+  const loader=document.getElementById('loader');
+  if('PerformanceObserver' in window){
+    let loaded=0;
+    const activity=new PerformanceObserver(list=>{
+      if(bar.value>=.21 || loader.hidden){activity.disconnect();return;}
+      for(const item of list.getEntries()) {
+        if(/\.(webp|bin|hdr)$/.test(item.name))loaded+=item.decodedBodySize || 0;
+      }
+      if(loaded>0){
+        const fraction=Math.min(1,loaded/17686488);
+        bar.value=.04+fraction*.16;
+        status.textContent='Loading the street · '+Math.round(100*fraction)+'%';
+      }
+    });
+    activity.observe({entryTypes:['resource']});
+  }
+})();
+</script>
+<script src="./app.js" onerror="document.getElementById('status').textContent='The download stopped. Check your connection.';document.getElementById('retry').hidden=false;document.getElementById('retry').onclick=()=>location.reload()"></script>
+</body>
+</html>

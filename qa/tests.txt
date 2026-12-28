@@ -1,0 +1,36 @@
+✔ architectural meshes contain finite, nondegenerate indexed triangles (98.3508ms)
+✔ frontages leave the walk and both 300 mm drains unobstructed (38.4606ms)
+✔ each plot has an upper floor and an entrance path meeting street grade (149.9787ms)
+✔ lit panes on both sides emit toward the street instead of into plaster (0.6684ms)
+✔ all nineteen original surface and sky inputs match the recorded byte counts and SHA-256 values (58.3457ms)
+✔ source panorama matches the capture manifest and retains linear HDR values (110.6547ms)
+✔ every prepared colour and surface-normal pair has matching dimensions (20.681ms)
+✔ lighting array covers every slice, gathers cool sky above roofs and warm bounce in the lane (16.5545ms)
+✔ the fine ground field darkens all four tyre contacts and leaves their pedestrian bypass clear (60.6065ms)
+✔ curb has a continuous visible face from eye height on both sides of the walk (26.7786ms)
+✔ the road meets the drainage channel over a continuous bed through both curves (7.0682ms)
+✔ the camera projects a known ruler onto the same long sensor edge in landscape and portrait (1.2689ms)
+✔ the default walk uses a wide body lens with a bounded portrait crop (0.1648ms)
+✔ the planted verge clears the camera and overhangs the walking corridor (320.3735ms)
+✔ both 96 m U drains have open slots, covers, bottom beds and recessed water (31.4752ms)
+✔ the cross streets close both turns and point light into the lane (269.9075ms)
+✔ footstep wetness follows the periodic noise data and remains bounded (0.6824ms)
+✔ full building and eave footprints clear neighbouring plots on both bends (249.381ms)
+✔ eye is 1.625 m above the road, still at rest, and steady mode removes gait (4.1097ms)
+✔ diagonals do not run faster and a released key coasts to rest (1.0345ms)
+✔ the car stops a fast walker from the front and rear and admits the left passage (1.5235ms)
+✔ drain edges, end stops, camera inclination and touch input remain bounded (1.4449ms)
+✔ guided walk clears the mirrors in both directions at 15 fps (6.9947ms)
+✔ guided walk clears the mirrors in both directions at 30 fps (7.0747ms)
+✔ guided walk clears the mirrors in both directions at 60 fps (6.5965ms)
+✔ guided walk clears the mirrors in both directions at 144 fps (10.8979ms)
+✔ mouse panning and manual movement cancel guided motion (0.1254ms)
+✔ baked probe filtering retains packed colour planes and excludes grid edges (0.4713ms)
+ℹ tests 28
+ℹ suites 0
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1011.9208

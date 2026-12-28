@@ -1,0 +1,42 @@
+[
+  {
+    "study": "yanaka",
+    "width": 4288,
+    "height": 2848,
+    "bytes": 10754326,
+    "sha256": "06db9be6920744b7e2057e807033d4fde655c5a1ae81f4f23374223b23e2363d",
+    "source": "https://commons.wikimedia.org/wiki/File:Tokyo_-_Yanaka_141A.jpg"
+  },
+  {
+    "study": "kyoto",
+    "width": 3024,
+    "height": 4032,
+    "bytes": 7271427,
+    "sha256": "e96f43c2fb2a2f487d4c30ba57aa353a5172e4d1421d9c4511e480302e3836b9",
+    "source": "https://commons.wikimedia.org/wiki/File:RainyKyotoAlleywayMorning.jpg"
+  },
+  {
+    "study": "kanazawa",
+    "width": 3024,
+    "height": 4032,
+    "bytes": 3102567,
+    "sha256": "31bb0c7c08d90edb813b09bd43188a45d903e41c93248f08baa49143ab0e4574",
+    "source": "https://commons.wikimedia.org/wiki/File:Quiet_lane_with_earthen_walls,_Kanazawa,_March_2026.jpg"
+  },
+  {
+    "study": "gion",
+    "width": 3773,
+    "height": 5031,
+    "bytes": 9712005,
+    "sha256": "537392964847185c75fc01395b96ef4773925f5f28f04aaf1e3bf3ec557e4101",
+    "source": "https://commons.wikimedia.org/wiki/File:Streets_of_Gion,_Kyoto_-_Gion7712.jpg"
+  },
+  {
+    "study": "nyudo",
+    "width": 1280,
+    "height": 914,
+    "bytes": 235337,
+    "sha256": "ddd0f3279fe7b34086dc3184d118b0b37fed5f1d654dae184998f05254692869",
+    "source": "https://commons.wikimedia.org/wiki/File:Cumulonimbus_Cloud_in_Japan.jpg"
+  }
+]

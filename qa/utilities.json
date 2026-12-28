@@ -1,0 +1,20 @@
+{
+  "scope": "Street geometry only. Atlas paint and browser rendering excluded.",
+  "meshes": 50,
+  "triangles": 256822,
+  "vertices": 278178,
+  "lampCount": 7,
+  "clearHeadlampRays": 2,
+  "groundedTires": 4,
+  "carMillimetres": {
+    "widthWithoutMirrors": 1490,
+    "lengthWithTrim": 3447,
+    "heightWithAerial": 1672
+  },
+  "minimumWireHeightMm": 4488,
+  "bicycleClearancesMm": [
+    1911,
+    1783,
+    1926
+  ]
+}

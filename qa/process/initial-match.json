@@ -1,0 +1,38 @@
+{
+  "htmlSHA256": "a337ca9402de9b1a77c6f168d93dd40c8445fde3f811f123709dd5f773392f92",
+  "firefox": "Firefox/162.0",
+  "chrome": "159.0.8154.113",
+  "issues": [],
+  "samples": [
+    {
+      "time": 0,
+      "station": -0.72,
+      "pixels": 746496,
+      "chromeSHA256": "36b6090b7c5f431b99f287d3ef231792b6aacf2f8688f44fce0abecb89fee973",
+      "firefoxSHA256": "1094834da2be68da42e23c36d41924dc6d19bc55a72610187bd071b2f2539c3c",
+      "meanAbsoluteLumaDelta": 1.9956011785738648,
+      "rms": 2.8107692362776135,
+      "aboveTenPct": 0.2511734825102881
+    },
+    {
+      "time": 17,
+      "station": 21.9111279707994,
+      "pixels": 746496,
+      "chromeSHA256": "eb80589626ec17b2648bc06c1862a59e09f5623d7ce65549bbcc1361ad1541e7",
+      "firefoxSHA256": "6664d4e67d6e7ca0dafcdd8aa5643d0de02f2b6621c463a4f62c11209811a645",
+      "meanAbsoluteLumaDelta": 8.351406783692067,
+      "rms": 18.106122514969517,
+      "aboveTenPct": 19.46842313957476
+    },
+    {
+      "time": 37,
+      "station": 46.94066094012548,
+      "pixels": 746496,
+      "chromeSHA256": "ce07b563b5374b7c359fc9b183b7875c50ebf944ffe7b5108d0da5dd0cfc6552",
+      "firefoxSHA256": "9563714504784c04d6fb28fa8ebb2889bfe33f9cfe73f6403e9ba36835c2e6b4",
+      "meanAbsoluteLumaDelta": 2.0959118465482374,
+      "rms": 4.089145343727345,
+      "aboveTenPct": 0.80737204218107
+    }
+  ]
+}

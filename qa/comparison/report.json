@@ -1,0 +1,39 @@
+{
+  "issues": [],
+  "network": [],
+  "screens": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "compared": [
+        "Reflections",
+        "Bounce",
+        "Misted air",
+        "Lamps",
+        "Grounding",
+        "Rain"
+      ],
+      "count": 12,
+      "right": 65
+    },
+    {
+      "name": "phone",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "compared": [
+        "Reflections",
+        "Bounce",
+        "Misted air",
+        "Lamps",
+        "Grounding",
+        "Rain"
+      ],
+      "count": 12,
+      "right": 66
+    }
+  ],
+  "studySHA256": "40484ca2f0d7b7a11de205df8404a56f0686b98d0712e0ada719c5c9a5e1fac0"
+}

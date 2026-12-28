@@ -1,0 +1,35 @@
+{
+  "name": "ameagari",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A walk after the rain",
+  "type": "module",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "build": "node tools/build.mjs",
+    "prepare:maps": "node tools/prepare.mjs raw",
+    "bake": "node tools/bake.mjs 768 --contacts && node tools/bake.mjs 2048",
+    "check:street": "node tools/utilities-check.mjs && node tools/clearance.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "qa": "node tools/walk.mjs",
+    "check:cost": "node tools/performance.mjs",
+    "check:release": "node tools/audit.mjs",
+    "qa:file": "node tools/walk.mjs --file && node tools/walk.mjs --file --mobile && node tools/accept.mjs",
+    "record": "node tools/record.mjs",
+    "stills": "node tools/photographs.mjs",
+    "study": "node tools/proof.mjs && node tools/check-proof.mjs",
+    "check:engines": "node tools/firefox.mjs && node tools/engines.mjs",
+    "check:road": "node tools/road-study.mjs",
+    "check:mirror": "node tools/reflect.mjs",
+    "check:video": "node tools/video-check.mjs"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "sharp": "0.35.6",
+    "three-mesh-bvh": "0.10.1"
+  }
+}

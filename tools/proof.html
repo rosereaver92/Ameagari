@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ameagari · A study of light</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--paper:#f9f3e8;--gold:#ffbf91;--sub:#bcbac1;--rule:#ffffff24}
+body{margin:0;color:var(--paper);font:15px/1.53 "Segoe UI",system-ui,sans-serif;background:#10131a;min-height:100vh}
+main{width:min(1240px,93vw);margin:auto;padding-bottom:58px}
+header{display:flex;align-items:center;gap:12px;padding:24px 0 18px;border-bottom:1px solid var(--rule)}
+.stamp{font:23px/1 "Yu Mincho",serif;background:#af422c;color:#fff4d9;padding:5px 3px 4px;transform:rotate(-4deg);display:inline-block}
+.title{font:25px Georgia,serif;letter-spacing:-.03em}
+header small{margin-left:auto;color:var(--sub);letter-spacing:.085em;text-transform:uppercase;font-size:11px}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:1em;flex-wrap:wrap}
+h1,h2{font:400 clamp(29px,3vw,48px)/1.07 Georgia,"Times New Roman",serif;margin:26px 0 15px;letter-spacing:-.028em}
+h2{font-size:clamp(27px,2.4vw,36px);margin-top:42px}
+p{margin:0;color:var(--sub)}
+button,input{font:inherit;color:inherit;cursor:pointer}
+button{border:none;background:none;padding:0}
+button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+#tabs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 15px}
+#tabs button{padding:7px 16px;border:1px solid var(--rule);border-radius:100px;font-size:14px}
+#tabs button[aria-pressed=true]{color:#241611;background:var(--gold);border-color:transparent}
+#tabs button:hover{border-color:var(--gold)}
+#stage{--cut:44%;position:relative;aspect-ratio:16/9;isolation:isolate;width:100%;margin:auto;border-radius:7px;overflow:hidden;background:#1f242d}
+#stage img{position:absolute;width:100%;height:100%;inset:0;object-fit:contain}
+#before{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+.line{position:absolute;top:0;left:var(--cut);height:100%;width:2px;transform:translateX(-1px);background:#fffaf0;box-shadow:0 0 4px #0006}
+.handle{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:#16161dbb;display:grid;place-items:center;border:2px solid #fffaf0;box-shadow:0 1px 5px #0005}
+#stage input{width:100%;height:100%;position:absolute;inset:0;z-index:3;opacity:0;margin:0;cursor:ew-resize}
+#stage:focus-within{outline:2px solid var(--gold);outline-offset:5px}
+.label{position:absolute;top:16px;background:#090c13c9;padding:5px 11px;border:1px solid #fff2;border-radius:5px;font-size:12px}
+#left{left:16px}#right{right:16px}
+#caption{display:grid;gap:28px;grid-template-columns:1fr auto;padding-top:13px;align-items:start}
+#caption p{max-width:780px}
+#metric{color:var(--gold);font-variant-numeric:tabular-nums;white-space:nowrap}
+.gallery{display:grid;gap:18px 14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.thumb-photo{width:100%;height:auto;border-radius:5px;display:block;margin-bottom:7px}
+.photo-btn{text-align:left;color:var(--sub);font-size:14px}
+.photo-btn:hover{color:var(--gold)}
+.photo-btn:hover .thumb-photo{outline:1px solid var(--gold)}
+#numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;border-block:1px solid var(--rule);padding:22px 0 25px;margin:35px 0 17px}
+#numbers b{display:block;color:var(--paper);font:32px Georgia,serif}
+footer{color:var(--sub);font-size:13px;max-width:845px}
+dialog{background:#12161e;color:var(--paper);padding:0;border:1px solid var(--rule);border-radius:8px;max-width:min(96vw,1600px);max-height:97dvh}
+dialog::backdrop{background:#07070ceb}
+#big{max-width:100%;max-height:calc(95dvh - 60px);display:block;object-fit:contain;margin:auto}
+dialog div{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:8px 18px}
+#close{padding:4px 8px;color:var(--gold)}
+@media(min-width:1200px) and (max-height:950px){main{width:min(1100px,92vw)}#stage{max-width:calc((100dvh - 289px)*1.7778);min-width:min(80vw,770px)}header{padding:16px 0 12px}h1{font-size:34px;margin:18px 0 12px}}
+@media(max-width:740px){main{width:94vw}.gallery,#numbers{grid-template-columns:repeat(2,minmax(0,1fr))}header{padding:16px 0}.title{font-size:22px}header small{font-size:9px}.row{display:block}.row p{font-size:13px;margin:0 0 15px}#tabs button{font-size:12px;padding:7px 11px}.label{top:7px;font-size:10px;padding:3px 7px}#left{left:7px}#right{right:7px}#caption{display:block;font-size:14px}#metric{margin-top:6px}#numbers b{font-size:26px}#numbers p{font-size:13px}.handle{width:32px;height:32px}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="stamp" lang="ja">雨</span><span class="title">Ameagari</span><small>Wakaba 2-chōme &nbsp; / &nbsp; 18:42</small></header>
+<div class="row"><h1>A study of light after rain</h1><p>Choose an effect. Drag the divider or use the arrow keys.</p></div>
+<nav id="tabs" aria-label="Lighting comparisons"></nav>
+<section id="stage" aria-label="Fixed camera and exposure">
+  <img id="after" alt=""><img id="before" alt="">
+  <div class="line"><div class="handle"><svg viewBox="0 0 24 24" width="23" height="23" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><path d="M9 7l-5 5 5 5m6-10 5 5-5 5"/></svg></div></div>
+  <div id="left" class="label"></div><div id="right" class="label"></div>
+  <input type="range" min="0" max="100" step="1" value="44" id="compare" aria-label="Reveal left image" aria-describedby="note">
+</section>
+<div id="caption" aria-live="polite"><p id="note"></p><p id="metric"></p></div>
+<h2>Along the route</h2>
+<div class="gallery" id="gallery"></div>
+<div id="numbers"></div>
+<footer>These are captures from the offline WebGL build. Each pair uses a locked camera and exposure. A pixel counts as changed when its weighted brightness differs by at least 3 on a scale of 0–255. Measurements use the original 1920 × 1080 frames. The images here are compressed for viewing. Lighting is processed in linear HDR and mapped to an sRGB display.</footer>
+</main>
+<dialog id="modal" aria-labelledby="modalName"><img id="big" alt=""><div><span id="modalName"></span><button id="close" type="button">Close &nbsp; ×</button></div></dialog>
+<script>
+const data=/*STUDY_DATA*/null;
+const q=id=>document.getElementById(id);
+function choose(i){
+  const [,a,b,left,right,note]=data.entries[i];
+  q('before').src=data.assets[a];
+  q('after').src=data.assets[b];
+  q('before').alt=left;
+  q('after').alt=right;
+  q('left').textContent=left;
+  q('right').textContent=right;
+  q('note').textContent=note;
+  q('metric').textContent=data.summary.validation[i].changedPct.toFixed(1)+'% of pixels changed';
+  Array.from(q('tabs').children).forEach((el,j)=>{el.setAttribute('aria-pressed',String(i===j));});
+  q('compare').value=44;
+  reveal();
+}
+function reveal(){
+  const v=q('compare').value;
+  q('stage').style.setProperty('--cut',v+'%');
+  q('compare').setAttribute('aria-valuetext',v+' percent '+q('left').textContent);
+  q('left').hidden=v<25;
+  q('right').hidden=v>75;
+}
+q('compare').oninput=reveal;
+data.entries.forEach(([label],i)=>{
+  const button=document.createElement('button');
+  button.textContent=label;
+  button.onclick=()=>choose(i);
+  q('tabs').appendChild(button);
+});
+choose(0);
+for(const [id,title] of data.views){
+  const btn=document.createElement('button');
+  const img=new Image();
+  img.className='thumb-photo'; btn.className='photo-btn';
+  img.src=data.assets[id];img.alt='';
+  img.width=1600;img.height=900;
+  btn.append(img,title);btn.onclick=()=>{
+    q('big').src=img.src;q('big').alt=title;q('modalName').textContent=title;
+    q('modal').showModal();
+  };
+  q('gallery').appendChild(btn);
+}
+q('close').onclick=()=>q('modal').close();
+q('modal').onclick=e=>{if(e.target===q('modal'))q('modal').close();};
+for(const [v,label] of [[data.summary.probes.toLocaleString('en-US'),'Light probes'],[data.summary.rays.toLocaleString('en-US'),'Rays per probe'],[data.summary.linear.maximum.toFixed(2)+'×','Peak linear channel / 1.0'],[data.summary.clipping.toFixed(4)+'%','Near-white pixels at arrival']]){
+  const p=document.createElement('p'),strong=document.createElement('b');
+  strong.textContent=v;
+  p.append(strong,label);
+  q('numbers').appendChild(p);
+}
+</script>
+</body>
+</html>

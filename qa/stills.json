@@ -1,0 +1,297 @@
+{
+  "browser": "159.0.8154.113",
+  "htmlSHA256": "a337ca9402de9b1a77c6f168d93dd40c8445fde3f811f123709dd5f773392f92",
+  "issues": [],
+  "external": [],
+  "stills": [
+    {
+      "pose": {
+        "s": -0.72,
+        "x": -0.02727875051375721,
+        "lateral": 0.018,
+        "eye": 1.625,
+        "sway": 0,
+        "yaw": -0.063,
+        "pitch": 0.036,
+        "roll": 0,
+        "walking": false,
+        "guide": 0,
+        "distance": 0
+      },
+      "exposure": 1.646484375,
+      "size": [
+        3840,
+        2160
+      ],
+      "linear": {
+        "size": [
+          3840,
+          2160
+        ],
+        "maximum": 13.6015625,
+        "aboveOne": 77573,
+        "invalid": 0,
+        "negative": 0,
+        "nonfinite": 0,
+        "samples": []
+      },
+      "name": "01-Wakaba",
+      "sha256": "349801c7ca5328ff53bfaf5b57f7c482e39dee9bf9c018505b5a9538875e6f57",
+      "bytes": 3836617
+    },
+    {
+      "pose": {
+        "s": 2.33,
+        "x": 0.1506571802834865,
+        "lateral": 0.059999999999999984,
+        "eye": 1.625,
+        "sway": 0,
+        "yaw": -0.044,
+        "pitch": 0.459,
+        "roll": 0,
+        "walking": false,
+        "guide": 0,
+        "distance": 0
+      },
+      "exposure": 1.294921875,
+      "size": [
+        3840,
+        2160
+      ],
+      "linear": {
+        "size": [
+          3840,
+          2160
+        ],
+        "maximum": 13.9921875,
+        "aboveOne": 132853,
+        "invalid": 0,
+        "negative": 0,
+        "nonfinite": 0,
+        "samples": []
+      },
+      "name": "02-Nyudo",
+      "sha256": "eb2c84f51ca2f3a663f2bc5160b05c3a73f1bbf566ab73ad04db8b3eb5921f80",
+      "bytes": 3896692
+    },
+    {
+      "pose": {
+        "s": 1.75,
+        "x": 0.15721539555608685,
+        "lateral": 0.09,
+        "eye": 1.43,
+        "sway": 0,
+        "yaw": 0.785,
+        "pitch": -0.068,
+        "roll": 0,
+        "walking": false,
+        "guide": 0,
+        "distance": 0
+      },
+      "exposure": 1.87109375,
+      "size": [
+        3840,
+        2160
+      ],
+      "linear": {
+        "size": [
+          3840,
+          2160
+        ],
+        "maximum": 13.6953125,
+        "aboveOne": 52771,
+        "invalid": 0,
+        "negative": 0,
+        "nonfinite": 0,
+        "samples": []
+      },
+      "name": "03-Under-the-eaves",
+      "sha256": "ef5b767dc8287c57d55879b82a9ef96ad7eb61cd6c7ff6a7936266d5b8a894f5",
+      "bytes": 3746910
+    },
+    {
+      "pose": {
+        "s": 8.64,
+        "x": 0.3285084707361222,
+        "lateral": 0.018000000000000016,
+        "eye": 1.625,
+        "sway": 0,
+        "yaw": -0.095,
+        "pitch": -0.046,
+        "roll": 0,
+        "walking": false,
+        "guide": 0,
+        "distance": 0
+      },
+      "exposure": 1.6298828125,
+      "size": [
+        3840,
+        2160
+      ],
+      "linear": {
+        "size": [
+          3840,
+          2160
+        ],
+        "maximum": 12.8671875,
+        "aboveOne": 30061,
+        "invalid": 0,
+        "negative": 0,
+        "nonfinite": 0,
+        "samples": []
+      },
+      "name": "04-The-bend",
+      "sha256": "e70ab5b61e2d4d45a268350c4f9d3771bad0f7c836272d433a7e0ca3ea3aaa77",
+      "bytes": 3692609
+    },
+    {
+      "pose": {
+        "s": 24.73,
+        "x": 0.6709908399120581,
+        "lateral": -1.105,
+        "eye": 1.32,
+        "sway": 0,
+        "yaw": -0.271,
+        "pitch": -0.117,
+        "roll": 0,
+        "walking": false,
+        "guide": 0,
+        "distance": 0
+      },
+      "exposure": 1.396484375,
+      "size": [
+        3840,
+        2160
+      ],
+      "linear": {
+        "size": [
+          3840,
+          2160
+        ],
+        "maximum": 14.0546875,
+        "aboveOne": 86345,
+        "invalid": 0,
+        "negative": 0,
+        "nonfinite": 0,
+        "samples": []
+      },
+      "name": "05-Headlights",
+      "sha256": "cd99add2e26bf7c65ffeb5c62c8b6f4471db57a6d41583b643e2a8c07519ed51",
+      "bytes": 3808074
+    },
+    {
+      "pose": {
+        "s": 0.26,
+        "x": 0.1522762372078809,
+        "lateral": 0.15,
+        "eye": 0.275,
+        "sway": 0,
+        "yaw": 0.021,
+        "pitch": -0.13,
+        "roll": 0,
+        "walking": false,
+        "guide": 0,
+        "distance": 0
+      },
+      "exposure": 1.765625,
+      "size": [
+        3840,
+        2160
+      ],
+      "linear": {
+        "size": [
+          3840,
+          2160
+        ],
+        "maximum": 12.09375,
+        "aboveOne": 40036,
+        "invalid": 0,
+        "negative": 0,
+        "nonfinite": 0,
+        "samples": []
+      },
+      "name": "06-Puddle",
+      "sha256": "03cf057910d457ff5088545476c32c50f0251899e906b391b9ed81de61c5549e",
+      "bytes": 3708508
+    },
+    {
+      "pose": {
+        "s": 11.2,
+        "x": 0.24327323295136202,
+        "lateral": -0.16,
+        "eye": 1.625,
+        "sway": 0,
+        "yaw": 3.046,
+        "pitch": 0.043,
+        "roll": 0,
+        "walking": false,
+        "guide": 0,
+        "distance": 0
+      },
+      "exposure": 1.720703125,
+      "size": [
+        3840,
+        2160
+      ],
+      "linear": {
+        "size": [
+          3840,
+          2160
+        ],
+        "maximum": 13.4140625,
+        "aboveOne": 40407,
+        "invalid": 0,
+        "negative": 0,
+        "nonfinite": 0,
+        "samples": []
+      },
+      "name": "07-Homeward",
+      "sha256": "91fbda2971ad30a1297a55376c2d5f28ed51e313b4bbe652171dc3ece010762f",
+      "bytes": 3760633
+    },
+    {
+      "pose": {
+        "s": 4.15,
+        "x": 0.10919546661756367,
+        "lateral": -0.05,
+        "eye": 1.467,
+        "sway": 0,
+        "yaw": -0.706,
+        "pitch": -0.689,
+        "roll": 0,
+        "walking": false,
+        "guide": 0,
+        "distance": 0
+      },
+      "exposure": 1.8330078125,
+      "size": [
+        3840,
+        2160
+      ],
+      "linear": {
+        "size": [
+          3840,
+          2160
+        ],
+        "maximum": 2.306640625,
+        "aboveOne": 872,
+        "invalid": 0,
+        "negative": 0,
+        "nonfinite": 0,
+        "samples": []
+      },
+      "name": "08-The-drain",
+      "sha256": "3fed96f7c719ea9b183c85abbda82c0d80a330f96f2bf2e9c90553c5be46ea4c",
+      "bytes": 3634366
+    }
+  ],
+  "gpu": {
+    "available": true,
+    "renderer": "ANGLE (AMD, AMD Radeon RX 9070 XT (0x00007550) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "version": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+    "textures": 16,
+    "samples": 8,
+    "halfFloat": true,
+    "max3d": 2048
+  }
+}

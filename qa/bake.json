@@ -1,0 +1,95 @@
+{
+  "sampleCount": 2048,
+  "diffuseBounces": 2,
+  "strip": 1,
+  "parallelFragments": 128,
+  "grid": {
+    "width": 64,
+    "height": 32,
+    "depth": 256,
+    "step": 0.375,
+    "origin": [
+      -12,
+      0,
+      -72
+    ]
+  },
+  "stats": {
+    "triangles": 1016005,
+    "depth": 29
+  },
+  "scene": {
+    "triangles": 1343082,
+    "meshes": 192,
+    "materials": 46,
+    "houses": 22,
+    "crossStreetHouses": 6,
+    "planting": {
+      "trees": {
+        "elm": 5,
+        "laurel": 4,
+        "pine": 6,
+        "holly": 2
+      },
+      "planters": 59,
+      "troughs": 7,
+      "wateringCans": 6,
+      "ivy": 8
+    },
+    "drainSections": {
+      "covered": 272,
+      "grates": 48
+    },
+    "poles": 14,
+    "emitters": 97,
+    "lampTypes": {
+      "porch": 33,
+      "window": 55,
+      "street": 7,
+      "headlight": 2
+    },
+    "busiestLightCluster": 18
+  },
+  "checks": {
+    "lane": {
+      "sky": [
+        0.006,
+        0.0083,
+        0.04019
+      ],
+      "bounce": [
+        0.02365,
+        0.01191,
+        0.00711
+      ]
+    },
+    "roof": {
+      "sky": [
+        0.04019,
+        0.03662,
+        0.11992
+      ],
+      "bounce": [
+        0.00711,
+        0.00482,
+        0.00711
+      ]
+    },
+    "canopy": {
+      "sky": [
+        0.00749,
+        0.00916,
+        0.03839
+      ],
+      "bounce": [
+        0.02069,
+        0.01191,
+        0.00711
+      ]
+    }
+  },
+  "denoising": "6-neighbour bilateral filter",
+  "primaryRays": 1073741824,
+  "compressedBytes": 3612682,
+  "renderer": "ANGLE (AMD, AMD Radeon RX 9070 XT (0x00007550) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

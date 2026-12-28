@@ -1,0 +1,179 @@
+{
+  "htmlSHA256": "a337ca9402de9b1a77c6f168d93dd40c8445fde3f811f123709dd5f773392f92",
+  "issues": [],
+  "network": [],
+  "stats": {
+    "puddle": {
+      "n": 142516,
+      "p05": 0.052978515625,
+      "median": 0.061004638671875,
+      "p95": 0.0689697265625
+    },
+    "wetPavement": {
+      "n": 136538,
+      "p05": 0.23095703125,
+      "median": 0.291259765625,
+      "p95": 0.388427734375
+    },
+    "dryingPavement": {
+      "n": 85512,
+      "p05": 0.63671875,
+      "median": 0.71826171875,
+      "p95": 0.779296875
+    },
+    "rainDisabled": {
+      "n": 504789,
+      "p05": 0.73583984375,
+      "median": 0.76123046875,
+      "p95": 0.78662109375
+    }
+  },
+  "counts": [
+    {
+      "station": -8,
+      "sampled": 19198,
+      "pooled": 73
+    },
+    {
+      "station": -6,
+      "sampled": 19189,
+      "pooled": 1489
+    },
+    {
+      "station": -4,
+      "sampled": 18235,
+      "pooled": 2057
+    },
+    {
+      "station": -2,
+      "sampled": 19190,
+      "pooled": 5438
+    },
+    {
+      "station": 0,
+      "sampled": 19199,
+      "pooled": 5374
+    },
+    {
+      "station": 2,
+      "sampled": 18651,
+      "pooled": 1523
+    },
+    {
+      "station": 4,
+      "sampled": 18429,
+      "pooled": 8163
+    },
+    {
+      "station": 6,
+      "sampled": 19193,
+      "pooled": 7390
+    },
+    {
+      "station": 8,
+      "sampled": 19192,
+      "pooled": 496
+    },
+    {
+      "station": 10,
+      "sampled": 19194,
+      "pooled": 5541
+    },
+    {
+      "station": 12,
+      "sampled": 19145,
+      "pooled": 3322
+    },
+    {
+      "station": 14,
+      "sampled": 19198,
+      "pooled": 3857
+    },
+    {
+      "station": 16,
+      "sampled": 19199,
+      "pooled": 15918
+    },
+    {
+      "station": 18,
+      "sampled": 18212,
+      "pooled": 12643
+    },
+    {
+      "station": 20,
+      "sampled": 19198,
+      "pooled": 16223
+    },
+    {
+      "station": 22,
+      "sampled": 19197,
+      "pooled": 13780
+    },
+    {
+      "station": 24,
+      "sampled": 19076,
+      "pooled": 3365
+    },
+    {
+      "station": 26,
+      "sampled": 19198,
+      "pooled": 450
+    },
+    {
+      "station": 28,
+      "sampled": 15593,
+      "pooled": 357
+    },
+    {
+      "station": 30,
+      "sampled": 0,
+      "pooled": 0
+    },
+    {
+      "station": 32,
+      "sampled": 14742,
+      "pooled": 3088
+    },
+    {
+      "station": 34,
+      "sampled": 18151,
+      "pooled": 6717
+    },
+    {
+      "station": 36,
+      "sampled": 19200,
+      "pooled": 6925
+    },
+    {
+      "station": 38,
+      "sampled": 19190,
+      "pooled": 6862
+    },
+    {
+      "station": 40,
+      "sampled": 19198,
+      "pooled": 7988
+    },
+    {
+      "station": 42,
+      "sampled": 19188,
+      "pooled": 1805
+    },
+    {
+      "station": 44,
+      "sampled": 18245,
+      "pooled": 40
+    },
+    {
+      "station": 46,
+      "sampled": 19189,
+      "pooled": 1632
+    }
+  ],
+  "sampleGrid": [
+    640,
+    480
+  ],
+  "pixelStep": 4,
+  "passed": true
+}

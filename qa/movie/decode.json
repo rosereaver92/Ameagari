@@ -1,0 +1,44 @@
+{
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "avg_frame_rate": "60/1",
+    "duration": "38.250000",
+    "nb_frames": "2295",
+    "side_data_list": [
+      {}
+    ]
+  },
+  "audio": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "avg_frame_rate": "0/0",
+    "duration": "38.250000",
+    "nb_frames": "1794"
+  },
+  "videoSHA256": "98202ed260dc813fb9113fa172f381d6781d763f6a1780e18f595938e44be070",
+  "htmlSHA256": "a337ca9402de9b1a77c6f168d93dd40c8445fde3f811f123709dd5f773392f92",
+  "decodedFrames": 2295,
+  "lumaAnalysisSize": [
+    192,
+    108
+  ],
+  "minAverage": 49.04812885802469,
+  "maxAverage": 67.60759066358025,
+  "minDeviation": 35.48832618433876,
+  "p50Change": 2.864824459876543,
+  "p99Change": 4.73876350308642,
+  "maxChange": 5.670138888888889,
+  "largestChangeAtFrame": 2220,
+  "decodedSamplesPerChannel": 1836000,
+  "peakDbFS": -7.058,
+  "rmsDbFS": -28.709,
+  "passed": true
+}

@@ -1,0 +1,98 @@
+{
+  "htmlSHA256": "a337ca9402de9b1a77c6f168d93dd40c8445fde3f811f123709dd5f773392f92",
+  "hashes": {
+    "dry": "e3c6645b59b23af9a04e12677aa85096cd9e785b30d0103d3265166d431ec3b8",
+    "home": "7f2ff294b7cc05171972484f383fa42c1bfd0ffa3730e59b47badb7d2aec249e",
+    "no-reflection": "d71edd4032d92a5a916eb0b16cd5e49d4b62dbd019b7e94f4cccdadf852d01f7",
+    "no-bounce": "8220cdabbaf4b6fb2595b22f06d8f32f5bfe5797998f617c5d3b01564e6f44b5",
+    "no-scattering": "d92c6a081d4a3b6360b130b789be9caf009995681250891722f78ebabe7d22f4",
+    "no-lamps": "dd9863d7da7fcc50db4f21d462466a7413f461a92bd2b6a483999edb092f6f7e",
+    "wet-glints": "8e18add12ea55425356d66b03f3d3246ce7b414bc1cea1b678b3f172d326b87c",
+    "no-contact": "00d5dc662697f05c4b39da131105be9c292a1de5b354ae2b607464d0be278c8c",
+    "tyres": "ec171284a8b357e908e5f02fca58e8bd85a7d73214b1c5ec8dd3f02299b4530d",
+    "turn": "ddae35d18c28b390b58672f35a784c95af772a4d18061ff14ebd569059f0e6dc",
+    "left": "b003d4cc6269888cf27c70f231b951ec8b84ac3f1eef673e06a0087555edcfc3",
+    "curb": "f61ed734381a3472b3e05787c058ebe7473a54f30ff46cb3458cd7c11c0518ed",
+    "car": "3976dfc17e059f9820812b3116e15281d40d49576880057af7d516ba15072521",
+    "sky": "59594538790072ecdc0735da6f1e19f658e61901507adb7a8e73d6b95caba1e0",
+    "rain": "453d87be623750ca108fe51ad9692a52cbcdf4994281b42dbae545aa2b5d2fac",
+    "reverse": "f8a08bbe0165f8e8e5cbd41bd7e7b60f83538116a5e0c4db64ad597a16f9340c",
+    "walk-06": "8e21496858432d58842b176bde1a483dd11c94ffb764b29f4dcb3ab2cd4f8aab",
+    "return-end": "d4f1131c59eeec8b6c4c4f09d21514226988bb500d014f57dc8f7b6e95b9b062",
+    "lens-30": "5de6d95a496dc61a5a3020b1bb9bd862a0d887d485cf61b68302c83ebb433ae0",
+    "lens-50": "c876a1f5dba0590d1cce95de921895da22d19023caeaeba12934991e7d9f1761"
+  },
+  "validation": [
+    {
+      "title": "Rain",
+      "disabled": "dry",
+      "enabled": "home",
+      "exposure": 1.640625,
+      "changedPct": 11.326726466049383,
+      "meanAbsoluteLumaDelta": 2.1206325442707077,
+      "roadAbsoluteLumaDelta": 11.668404394036441
+    },
+    {
+      "title": "Reflections",
+      "disabled": "no-reflection",
+      "enabled": "home",
+      "exposure": 1.640625,
+      "changedPct": 8.70606674382716,
+      "meanAbsoluteLumaDelta": 2.353830141108044,
+      "roadAbsoluteLumaDelta": 13.443382987054736
+    },
+    {
+      "title": "Bounce",
+      "disabled": "no-bounce",
+      "enabled": "home",
+      "exposure": 1.640625,
+      "changedPct": 8.26929012345679,
+      "meanAbsoluteLumaDelta": 1.3271900844936293,
+      "roadAbsoluteLumaDelta": 1.0333397011612717
+    },
+    {
+      "title": "Misted air",
+      "disabled": "no-scattering",
+      "enabled": "home",
+      "exposure": 1.640625,
+      "changedPct": 18.929542824074073,
+      "meanAbsoluteLumaDelta": 2.4266276890484244,
+      "roadAbsoluteLumaDelta": 0.03997116189447313
+    },
+    {
+      "title": "Lamps",
+      "disabled": "no-lamps",
+      "enabled": "wet-glints",
+      "exposure": 1.7978515625,
+      "changedPct": 92.34235146604938,
+      "meanAbsoluteLumaDelta": 18.365174885953515,
+      "roadAbsoluteLumaDelta": 15.861789452690902
+    },
+    {
+      "title": "Grounding",
+      "disabled": "no-contact",
+      "enabled": "tyres",
+      "exposure": 1.3564453125,
+      "changedPct": 6.308063271604938,
+      "meanAbsoluteLumaDelta": 1.0275653450036604,
+      "roadAbsoluteLumaDelta": 0
+    }
+  ],
+  "width": 1920,
+  "height": 1080,
+  "linear": {
+    "size": [
+      1920,
+      1080
+    ],
+    "maximum": 13.3671875,
+    "aboveOne": 18672,
+    "invalid": 0,
+    "negative": 0,
+    "nonfinite": 0,
+    "samples": []
+  },
+  "probes": 524288,
+  "rays": 2048,
+  "clipping": 0.002
+}

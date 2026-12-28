@@ -1,0 +1,3621 @@
+{
+  "htmlSHA256": "a337ca9402de9b1a77c6f168d93dd40c8445fde3f811f123709dd5f773392f92",
+  "runs": [
+    {
+      "timerExtension": true,
+      "initializationMS": 6674,
+      "render": [
+        1087,
+        611
+      ],
+      "quality": "eco",
+      "drawCalls": 427,
+      "trianglesPerFrame": 2481477,
+      "textures": 66,
+      "programs": 31,
+      "samples": [
+        {
+          "station": -0.468,
+          "cpu": 1.8,
+          "completed": 5.1,
+          "gpu": 1.6449
+        },
+        {
+          "station": -0.119,
+          "cpu": 1.6,
+          "completed": 3.9,
+          "gpu": 1.417
+        },
+        {
+          "station": 0.235,
+          "cpu": 1.7,
+          "completed": 3.5,
+          "gpu": 1.4038
+        },
+        {
+          "station": 0.589,
+          "cpu": 1.7,
+          "completed": 3.7,
+          "gpu": 2.464
+        },
+        {
+          "station": 0.943,
+          "cpu": 1.5,
+          "completed": 3.5,
+          "gpu": 1.4807
+        },
+        {
+          "station": 1.296,
+          "cpu": 1.7,
+          "completed": 10,
+          "gpu": 1.6696
+        },
+        {
+          "station": 1.649,
+          "cpu": 1.6,
+          "completed": 10.8,
+          "gpu": 1.4648
+        },
+        {
+          "station": 2.001,
+          "cpu": 1.7,
+          "completed": 18.6,
+          "gpu": 1.5539
+        },
+        {
+          "station": 2.352,
+          "cpu": 1.7,
+          "completed": 3.8,
+          "gpu": 1.4594
+        },
+        {
+          "station": 2.702,
+          "cpu": 1.8,
+          "completed": 4.3,
+          "gpu": 1.5307
+        },
+        {
+          "station": 3.05,
+          "cpu": 1.4,
+          "completed": 3.8,
+          "gpu": 1.6288
+        },
+        {
+          "station": 3.398,
+          "cpu": 1.4,
+          "completed": 9.3,
+          "gpu": 1.7835
+        },
+        {
+          "station": 3.744,
+          "cpu": 1.7,
+          "completed": 7.8,
+          "gpu": 1.4932
+        },
+        {
+          "station": 4.088,
+          "cpu": 1.7,
+          "completed": 19.1,
+          "gpu": 1.4251
+        },
+        {
+          "station": 4.431,
+          "cpu": 2.6,
+          "completed": 4.6,
+          "gpu": 3.241
+        },
+        {
+          "station": 4.773,
+          "cpu": 1.9,
+          "completed": 3.7,
+          "gpu": 1.3861
+        },
+        {
+          "station": 5.112,
+          "cpu": 2,
+          "completed": 4,
+          "gpu": 1.409
+        },
+        {
+          "station": 5.45,
+          "cpu": 1.5,
+          "completed": 21.2,
+          "gpu": 1.4024
+        },
+        {
+          "station": 5.786,
+          "cpu": 1.7,
+          "completed": 21.6,
+          "gpu": 1.2848
+        },
+        {
+          "station": 6.12,
+          "cpu": 2.4,
+          "completed": 4.8,
+          "gpu": 1.2374
+        },
+        {
+          "station": 6.453,
+          "cpu": 1.9,
+          "completed": 4.2,
+          "gpu": 1.3685
+        },
+        {
+          "station": 6.784,
+          "cpu": 1.6,
+          "completed": 4,
+          "gpu": 1.3623
+        },
+        {
+          "station": 7.113,
+          "cpu": 1.6,
+          "completed": 3.6,
+          "gpu": 1.3944
+        },
+        {
+          "station": 7.441,
+          "cpu": 1.5,
+          "completed": 4.9,
+          "gpu": 1.3358
+        },
+        {
+          "station": 7.767,
+          "cpu": 1.7,
+          "completed": 7.9,
+          "gpu": 1.5166
+        },
+        {
+          "station": 8.091,
+          "cpu": 1.3,
+          "completed": 16.9,
+          "gpu": 1.2672
+        },
+        {
+          "station": 8.414,
+          "cpu": 1.6,
+          "completed": 3.5,
+          "gpu": 1.117
+        },
+        {
+          "station": 8.736,
+          "cpu": 1.4,
+          "completed": 3.3,
+          "gpu": 1.1866
+        },
+        {
+          "station": 9.057,
+          "cpu": 1.4,
+          "completed": 3.5,
+          "gpu": 1.2905
+        },
+        {
+          "station": 9.377,
+          "cpu": 1.4,
+          "completed": 3.5,
+          "gpu": 1.2649
+        },
+        {
+          "station": 9.696,
+          "cpu": 1.3,
+          "completed": 5.4,
+          "gpu": 1.245
+        },
+        {
+          "station": 10.014,
+          "cpu": 1.4,
+          "completed": 18.8,
+          "gpu": 1.159
+        },
+        {
+          "station": 10.331,
+          "cpu": 1.6,
+          "completed": 11.2,
+          "gpu": 1.1908
+        },
+        {
+          "station": 10.648,
+          "cpu": 1.9,
+          "completed": 4,
+          "gpu": 2.4466
+        },
+        {
+          "station": 10.964,
+          "cpu": 1.5,
+          "completed": 12.6,
+          "gpu": 1.3501
+        },
+        {
+          "station": 11.28,
+          "cpu": 1.3,
+          "completed": 18.8,
+          "gpu": 1.3536
+        },
+        {
+          "station": 11.596,
+          "cpu": 1.7,
+          "completed": 10.3,
+          "gpu": 1.4999
+        },
+        {
+          "station": 11.912,
+          "cpu": 1.5,
+          "completed": 4,
+          "gpu": 1.2426
+        },
+        {
+          "station": 12.229,
+          "cpu": 1.6,
+          "completed": 12,
+          "gpu": 1.5661
+        },
+        {
+          "station": 12.545,
+          "cpu": 1.6,
+          "completed": 7.9,
+          "gpu": 1.3076
+        },
+        {
+          "station": 12.862,
+          "cpu": 1.7,
+          "completed": 6.5,
+          "gpu": 1.3144
+        },
+        {
+          "station": 13.18,
+          "cpu": 1.9,
+          "completed": 6.6,
+          "gpu": 1.2776
+        },
+        {
+          "station": 13.498,
+          "cpu": 1.5,
+          "completed": 3.9,
+          "gpu": 1.1864
+        },
+        {
+          "station": 13.817,
+          "cpu": 1.1,
+          "completed": 3.7,
+          "gpu": 1.3889
+        },
+        {
+          "station": 14.137,
+          "cpu": 1.3,
+          "completed": 3.4,
+          "gpu": 1.3842
+        },
+        {
+          "station": 14.459,
+          "cpu": 0.9,
+          "completed": 9.1,
+          "gpu": 1.3301
+        },
+        {
+          "station": 14.781,
+          "cpu": 1.5,
+          "completed": 7.4,
+          "gpu": 1.2594
+        },
+        {
+          "station": 15.105,
+          "cpu": 1.7,
+          "completed": 7.7,
+          "gpu": 1.1658
+        },
+        {
+          "station": 15.43,
+          "cpu": 2.3,
+          "completed": 9.8,
+          "gpu": 1.2449
+        },
+        {
+          "station": 15.757,
+          "cpu": 1.6,
+          "completed": 3.8,
+          "gpu": 1.2219
+        },
+        {
+          "station": 16.085,
+          "cpu": 1.2,
+          "completed": 3.7,
+          "gpu": 1.3695
+        },
+        {
+          "station": 16.415,
+          "cpu": 1.3,
+          "completed": 10.1,
+          "gpu": 1.2956
+        },
+        {
+          "station": 16.746,
+          "cpu": 2,
+          "completed": 6.7,
+          "gpu": 1.2974
+        },
+        {
+          "station": 17.08,
+          "cpu": 1.5,
+          "completed": 7.9,
+          "gpu": 1.1934
+        },
+        {
+          "station": 17.415,
+          "cpu": 1.5,
+          "completed": 6.4,
+          "gpu": 1.2895
+        },
+        {
+          "station": 17.751,
+          "cpu": 1.5,
+          "completed": 3.3,
+          "gpu": 1.1747
+        },
+        {
+          "station": 18.09,
+          "cpu": 1.6,
+          "completed": 3.6,
+          "gpu": 1.9111
+        },
+        {
+          "station": 18.43,
+          "cpu": 1.5,
+          "completed": 3.7,
+          "gpu": 1.3594
+        },
+        {
+          "station": 18.772,
+          "cpu": 1.4,
+          "completed": 3.5,
+          "gpu": 1.3498
+        },
+        {
+          "station": 19.115,
+          "cpu": 1.6,
+          "completed": 3.8,
+          "gpu": 1.3534
+        },
+        {
+          "station": 19.461,
+          "cpu": 1.5,
+          "completed": 12,
+          "gpu": 10.7869
+        },
+        {
+          "station": 19.807,
+          "cpu": 2.3,
+          "completed": 7.7,
+          "gpu": 1.336
+        },
+        {
+          "station": 20.155,
+          "cpu": 1.3,
+          "completed": 7.5,
+          "gpu": 1.2001
+        },
+        {
+          "station": 20.504,
+          "cpu": 1.5,
+          "completed": 7.4,
+          "gpu": 1.2996
+        },
+        {
+          "station": 20.855,
+          "cpu": 1.4,
+          "completed": 3.1,
+          "gpu": 1.1602
+        },
+        {
+          "station": 21.206,
+          "cpu": 1.1,
+          "completed": 2.9,
+          "gpu": 1.2359
+        },
+        {
+          "station": 21.558,
+          "cpu": 1,
+          "completed": 2.8,
+          "gpu": 1.2882
+        },
+        {
+          "station": 21.911,
+          "cpu": 1.3,
+          "completed": 9.1,
+          "gpu": 1.2028
+        },
+        {
+          "station": 22.265,
+          "cpu": 1.1,
+          "completed": 7.2,
+          "gpu": 1.1541
+        },
+        {
+          "station": 22.618,
+          "cpu": 1.1,
+          "completed": 7.5,
+          "gpu": 1.0117
+        },
+        {
+          "station": 22.972,
+          "cpu": 1.1,
+          "completed": 6.7,
+          "gpu": 1.0999
+        },
+        {
+          "station": 23.326,
+          "cpu": 1.3,
+          "completed": 2.9,
+          "gpu": 1.0108
+        },
+        {
+          "station": 23.68,
+          "cpu": 1,
+          "completed": 3,
+          "gpu": 1.0912
+        },
+        {
+          "station": 24.033,
+          "cpu": 1,
+          "completed": 3,
+          "gpu": 1.148
+        },
+        {
+          "station": 24.386,
+          "cpu": 1,
+          "completed": 3,
+          "gpu": 1.1663
+        },
+        {
+          "station": 24.739,
+          "cpu": 0.9,
+          "completed": 6.5,
+          "gpu": 1.0487
+        },
+        {
+          "station": 25.09,
+          "cpu": 1.1,
+          "completed": 7.7,
+          "gpu": 1.0654
+        },
+        {
+          "station": 25.44,
+          "cpu": 1.3,
+          "completed": 7.3,
+          "gpu": 0.9686
+        },
+        {
+          "station": 25.789,
+          "cpu": 1.2,
+          "completed": 7.5,
+          "gpu": 1.0546
+        },
+        {
+          "station": 26.137,
+          "cpu": 1.1,
+          "completed": 2.6,
+          "gpu": 0.951
+        },
+        {
+          "station": 26.484,
+          "cpu": 0.8,
+          "completed": 2.5,
+          "gpu": 1.0604
+        },
+        {
+          "station": 26.829,
+          "cpu": 1.1,
+          "completed": 10,
+          "gpu": 1.059
+        },
+        {
+          "station": 27.172,
+          "cpu": 1.2,
+          "completed": 6.9,
+          "gpu": 1.027
+        },
+        {
+          "station": 27.514,
+          "cpu": 1.1,
+          "completed": 7.5,
+          "gpu": 0.9386
+        },
+        {
+          "station": 27.854,
+          "cpu": 1.2,
+          "completed": 7.7,
+          "gpu": 0.945
+        },
+        {
+          "station": 28.192,
+          "cpu": 1,
+          "completed": 2.4,
+          "gpu": 0.8511
+        },
+        {
+          "station": 28.529,
+          "cpu": 0.8,
+          "completed": 2.3,
+          "gpu": 0.9907
+        },
+        {
+          "station": 28.864,
+          "cpu": 1.1,
+          "completed": 2.7,
+          "gpu": 1.0015
+        },
+        {
+          "station": 29.197,
+          "cpu": 0.9,
+          "completed": 10.1,
+          "gpu": 0.9555
+        },
+        {
+          "station": 29.528,
+          "cpu": 1,
+          "completed": 7.2,
+          "gpu": 0.9421
+        },
+        {
+          "station": 29.858,
+          "cpu": 0.9,
+          "completed": 8,
+          "gpu": 0.8832
+        },
+        {
+          "station": 30.186,
+          "cpu": 0.7,
+          "completed": 9.5,
+          "gpu": 0.8785
+        },
+        {
+          "station": 30.513,
+          "cpu": 1.2,
+          "completed": 2.9,
+          "gpu": 0.8122
+        },
+        {
+          "station": 30.838,
+          "cpu": 1.1,
+          "completed": 2.8,
+          "gpu": 0.8993
+        },
+        {
+          "station": 31.162,
+          "cpu": 0.7,
+          "completed": 8.6,
+          "gpu": 0.863
+        },
+        {
+          "station": 31.484,
+          "cpu": 0.8,
+          "completed": 7.6,
+          "gpu": 0.8268
+        },
+        {
+          "station": 31.805,
+          "cpu": 0.6,
+          "completed": 7.2,
+          "gpu": 0.7507
+        },
+        {
+          "station": 32.125,
+          "cpu": 0.6,
+          "completed": 7,
+          "gpu": 0.8189
+        },
+        {
+          "station": 32.444,
+          "cpu": 0.8,
+          "completed": 2.3,
+          "gpu": 0.7298
+        },
+        {
+          "station": 32.762,
+          "cpu": 0.8,
+          "completed": 2.5,
+          "gpu": 0.7356
+        },
+        {
+          "station": 33.08,
+          "cpu": 0.9,
+          "completed": 2.5,
+          "gpu": 0.8369
+        },
+        {
+          "station": 33.397,
+          "cpu": 0.7,
+          "completed": 2.3,
+          "gpu": 0.8278
+        },
+        {
+          "station": 33.713,
+          "cpu": 0.6,
+          "completed": 2.3,
+          "gpu": 0.8156
+        },
+        {
+          "station": 34.029,
+          "cpu": 0.7,
+          "completed": 7,
+          "gpu": 0.7888
+        },
+        {
+          "station": 34.346,
+          "cpu": 0.6,
+          "completed": 6.7,
+          "gpu": 0.7757
+        },
+        {
+          "station": 34.662,
+          "cpu": 0.7,
+          "completed": 6.7,
+          "gpu": 0.7182
+        },
+        {
+          "station": 34.978,
+          "cpu": 0.7,
+          "completed": 7.2,
+          "gpu": 0.776
+        },
+        {
+          "station": 35.294,
+          "cpu": 0.7,
+          "completed": 2.1,
+          "gpu": 0.7076
+        },
+        {
+          "station": 35.611,
+          "cpu": 0.6,
+          "completed": 2.6,
+          "gpu": 0.7587
+        },
+        {
+          "station": 35.928,
+          "cpu": 0.8,
+          "completed": 2.7,
+          "gpu": 0.8517
+        },
+        {
+          "station": 36.246,
+          "cpu": 0.9,
+          "completed": 2.6,
+          "gpu": 0.8473
+        },
+        {
+          "station": 36.565,
+          "cpu": 0.8,
+          "completed": 4.7,
+          "gpu": 0.8051
+        },
+        {
+          "station": 36.885,
+          "cpu": 0.9,
+          "completed": 7.1,
+          "gpu": 0.7964
+        },
+        {
+          "station": 37.206,
+          "cpu": 1,
+          "completed": 7.6,
+          "gpu": 0.7219
+        },
+        {
+          "station": 37.528,
+          "cpu": 1.1,
+          "completed": 6,
+          "gpu": 0.7762
+        },
+        {
+          "station": 37.851,
+          "cpu": 0.9,
+          "completed": 2.3,
+          "gpu": 0.7015
+        },
+        {
+          "station": 38.176,
+          "cpu": 1,
+          "completed": 2.7,
+          "gpu": 0.8012
+        },
+        {
+          "station": 38.502,
+          "cpu": 0.8,
+          "completed": 2.5,
+          "gpu": 0.806
+        },
+        {
+          "station": 38.83,
+          "cpu": 0.9,
+          "completed": 2.6,
+          "gpu": 0.781
+        },
+        {
+          "station": 39.159,
+          "cpu": 0.8,
+          "completed": 4.9,
+          "gpu": 0.7437
+        },
+        {
+          "station": 39.49,
+          "cpu": 0.7,
+          "completed": 5.9,
+          "gpu": 0.7082
+        },
+        {
+          "station": 39.823,
+          "cpu": 0.6,
+          "completed": 7,
+          "gpu": 0.6408
+        },
+        {
+          "station": 40.158,
+          "cpu": 0.9,
+          "completed": 6.2,
+          "gpu": 0.6817
+        },
+        {
+          "station": 40.494,
+          "cpu": 0.6,
+          "completed": 2,
+          "gpu": 0.6408
+        },
+        {
+          "station": 40.832,
+          "cpu": 0.9,
+          "completed": 2.4,
+          "gpu": 0.6808
+        },
+        {
+          "station": 41.171,
+          "cpu": 0.7,
+          "completed": 2.4,
+          "gpu": 0.7249
+        },
+        {
+          "station": 41.513,
+          "cpu": 0.5,
+          "completed": 2.2,
+          "gpu": 0.7588
+        },
+        {
+          "station": 41.856,
+          "cpu": 0.9,
+          "completed": 6,
+          "gpu": 0.7776
+        },
+        {
+          "station": 42.2,
+          "cpu": 0.8,
+          "completed": 7,
+          "gpu": 0.7324
+        },
+        {
+          "station": 42.547,
+          "cpu": 0.6,
+          "completed": 7.3,
+          "gpu": 0.6544
+        },
+        {
+          "station": 42.894,
+          "cpu": 0.6,
+          "completed": 6.7,
+          "gpu": 0.7239
+        },
+        {
+          "station": 43.243,
+          "cpu": 0.6,
+          "completed": 2,
+          "gpu": 0.6734
+        },
+        {
+          "station": 43.593,
+          "cpu": 0.6,
+          "completed": 2.2,
+          "gpu": 0.7005
+        },
+        {
+          "station": 43.944,
+          "cpu": 0.9,
+          "completed": 2.6,
+          "gpu": 0.7381
+        },
+        {
+          "station": 44.296,
+          "cpu": 0.5,
+          "completed": 5.3,
+          "gpu": 0.7345
+        },
+        {
+          "station": 44.649,
+          "cpu": 0.7,
+          "completed": 7.2,
+          "gpu": 0.7391
+        },
+        {
+          "station": 45.002,
+          "cpu": 0.5,
+          "completed": 7,
+          "gpu": 0.6476
+        },
+        {
+          "station": 45.356,
+          "cpu": 0.6,
+          "completed": 6.2,
+          "gpu": 0.6749
+        },
+        {
+          "station": 45.71,
+          "cpu": 0.4,
+          "completed": 1.8,
+          "gpu": 0.6088
+        },
+        {
+          "station": 46.064,
+          "cpu": 0.6,
+          "completed": 2.3,
+          "gpu": 0.6018
+        },
+        {
+          "station": 46.416,
+          "cpu": 0.6,
+          "completed": 2,
+          "gpu": 0.6708
+        },
+        {
+          "station": 46.692,
+          "cpu": 0.8,
+          "completed": 2.2,
+          "gpu": 0.6786
+        },
+        {
+          "station": 46.844,
+          "cpu": 0.9,
+          "completed": 6.3,
+          "gpu": 0.684
+        },
+        {
+          "station": 46.921,
+          "cpu": 0.7,
+          "completed": 6.9,
+          "gpu": 0.6851
+        }
+      ],
+      "view": [
+        1920,
+        1080
+      ],
+      "submitMS": {
+        "count": 144,
+        "p50": 1.1,
+        "p95": 1.9,
+        "max": 2.6
+      },
+      "completedMS": {
+        "count": 144,
+        "p50": 5.3,
+        "p95": 12.6,
+        "max": 21.6
+      },
+      "gpuMS": {
+        "count": 144,
+        "p50": 1.0999,
+        "p95": 1.6449,
+        "max": 10.7869
+      }
+    },
+    {
+      "timerExtension": true,
+      "initializationMS": 5008,
+      "render": [
+        1920,
+        1080
+      ],
+      "quality": "high",
+      "drawCalls": 427,
+      "trianglesPerFrame": 2481477,
+      "textures": 66,
+      "programs": 31,
+      "samples": [
+        {
+          "station": -0.468,
+          "cpu": 1.9,
+          "completed": 5.5,
+          "gpu": 4.3325
+        },
+        {
+          "station": -0.119,
+          "cpu": 1.9,
+          "completed": 5.1,
+          "gpu": 2.7656
+        },
+        {
+          "station": 0.235,
+          "cpu": 1.8,
+          "completed": 5.3,
+          "gpu": 2.809
+        },
+        {
+          "station": 0.589,
+          "cpu": 1.4,
+          "completed": 4.8,
+          "gpu": 2.735
+        },
+        {
+          "station": 0.943,
+          "cpu": 1.3,
+          "completed": 10.5,
+          "gpu": 2.7362
+        },
+        {
+          "station": 1.296,
+          "cpu": 1.3,
+          "completed": 12.5,
+          "gpu": 2.8608
+        },
+        {
+          "station": 1.649,
+          "cpu": 1.5,
+          "completed": 25.7,
+          "gpu": 14.7349
+        },
+        {
+          "station": 2.001,
+          "cpu": 1.8,
+          "completed": 4.9,
+          "gpu": 2.8893
+        },
+        {
+          "station": 2.352,
+          "cpu": 1.5,
+          "completed": 5.2,
+          "gpu": 3.0384
+        },
+        {
+          "station": 2.702,
+          "cpu": 1.5,
+          "completed": 5,
+          "gpu": 3.0559
+        },
+        {
+          "station": 3.05,
+          "cpu": 1.4,
+          "completed": 10.1,
+          "gpu": 2.8806
+        },
+        {
+          "station": 3.398,
+          "cpu": 1.5,
+          "completed": 19.4,
+          "gpu": 2.6634
+        },
+        {
+          "station": 3.744,
+          "cpu": 1.5,
+          "completed": 12.5,
+          "gpu": 2.625
+        },
+        {
+          "station": 4.088,
+          "cpu": 1.3,
+          "completed": 4.3,
+          "gpu": 2.4901
+        },
+        {
+          "station": 4.431,
+          "cpu": 1.3,
+          "completed": 5,
+          "gpu": 2.8418
+        },
+        {
+          "station": 4.773,
+          "cpu": 1.3,
+          "completed": 9,
+          "gpu": 2.7112
+        },
+        {
+          "station": 5.112,
+          "cpu": 1.3,
+          "completed": 9,
+          "gpu": 2.6254
+        },
+        {
+          "station": 5.45,
+          "cpu": 1.3,
+          "completed": 9,
+          "gpu": 2.6888
+        },
+        {
+          "station": 5.786,
+          "cpu": 1.4,
+          "completed": 11.9,
+          "gpu": 2.5358
+        },
+        {
+          "station": 6.12,
+          "cpu": 1.4,
+          "completed": 4,
+          "gpu": 2.3688
+        },
+        {
+          "station": 6.453,
+          "cpu": 1.2,
+          "completed": 4.3,
+          "gpu": 2.7215
+        },
+        {
+          "station": 6.784,
+          "cpu": 0.9,
+          "completed": 7.5,
+          "gpu": 2.5862
+        },
+        {
+          "station": 7.113,
+          "cpu": 1.4,
+          "completed": 8.2,
+          "gpu": 2.505
+        },
+        {
+          "station": 7.441,
+          "cpu": 1.4,
+          "completed": 8.6,
+          "gpu": 2.4481
+        },
+        {
+          "station": 7.767,
+          "cpu": 1.4,
+          "completed": 12.5,
+          "gpu": 2.5002
+        },
+        {
+          "station": 8.091,
+          "cpu": 1.7,
+          "completed": 4.5,
+          "gpu": 2.308
+        },
+        {
+          "station": 8.414,
+          "cpu": 1.4,
+          "completed": 4.2,
+          "gpu": 2.5644
+        },
+        {
+          "station": 8.736,
+          "cpu": 1.2,
+          "completed": 5.5,
+          "gpu": 2.517
+        },
+        {
+          "station": 9.057,
+          "cpu": 1.3,
+          "completed": 7.2,
+          "gpu": 2.292
+        },
+        {
+          "station": 9.377,
+          "cpu": 1.2,
+          "completed": 19.8,
+          "gpu": 2.4447
+        },
+        {
+          "station": 9.696,
+          "cpu": 2.3,
+          "completed": 5.1,
+          "gpu": 2.3168
+        },
+        {
+          "station": 10.014,
+          "cpu": 1.5,
+          "completed": 4.5,
+          "gpu": 2.4786
+        },
+        {
+          "station": 10.331,
+          "cpu": 1.2,
+          "completed": 4.2,
+          "gpu": 2.6032
+        },
+        {
+          "station": 10.648,
+          "cpu": 1.3,
+          "completed": 4.5,
+          "gpu": 2.6581
+        },
+        {
+          "station": 10.964,
+          "cpu": 1.2,
+          "completed": 6.5,
+          "gpu": 2.6108
+        },
+        {
+          "station": 11.28,
+          "cpu": 1.2,
+          "completed": 8.3,
+          "gpu": 2.5556
+        },
+        {
+          "station": 11.596,
+          "cpu": 1.1,
+          "completed": 19.6,
+          "gpu": 2.4848
+        },
+        {
+          "station": 11.912,
+          "cpu": 1.4,
+          "completed": 4.4,
+          "gpu": 2.3309
+        },
+        {
+          "station": 12.229,
+          "cpu": 1.2,
+          "completed": 4.1,
+          "gpu": 2.4054
+        },
+        {
+          "station": 12.545,
+          "cpu": 1.2,
+          "completed": 4.4,
+          "gpu": 2.7328
+        },
+        {
+          "station": 12.862,
+          "cpu": 1.1,
+          "completed": 4.5,
+          "gpu": 2.6862
+        },
+        {
+          "station": 13.18,
+          "cpu": 1.2,
+          "completed": 6.5,
+          "gpu": 2.5702
+        },
+        {
+          "station": 13.498,
+          "cpu": 1.1,
+          "completed": 19.8,
+          "gpu": 2.4151
+        },
+        {
+          "station": 13.817,
+          "cpu": 1.6,
+          "completed": 8.9,
+          "gpu": 2.4486
+        },
+        {
+          "station": 14.137,
+          "cpu": 1.3,
+          "completed": 4.9,
+          "gpu": 2.4054
+        },
+        {
+          "station": 14.459,
+          "cpu": 1.2,
+          "completed": 4.6,
+          "gpu": 2.7112
+        },
+        {
+          "station": 14.781,
+          "cpu": 1.4,
+          "completed": 10.2,
+          "gpu": 2.5934
+        },
+        {
+          "station": 15.105,
+          "cpu": 1.6,
+          "completed": 8.7,
+          "gpu": 2.6058
+        },
+        {
+          "station": 15.43,
+          "cpu": 1.1,
+          "completed": 8.6,
+          "gpu": 2.4482
+        },
+        {
+          "station": 15.757,
+          "cpu": 1.5,
+          "completed": 11.1,
+          "gpu": 2.4374
+        },
+        {
+          "station": 16.085,
+          "cpu": 1.5,
+          "completed": 4.8,
+          "gpu": 2.3432
+        },
+        {
+          "station": 16.415,
+          "cpu": 1.2,
+          "completed": 4.4,
+          "gpu": 2.6832
+        },
+        {
+          "station": 16.746,
+          "cpu": 1,
+          "completed": 4.4,
+          "gpu": 2.6849
+        },
+        {
+          "station": 17.08,
+          "cpu": 1.2,
+          "completed": 7.4,
+          "gpu": 2.6052
+        },
+        {
+          "station": 17.415,
+          "cpu": 1.4,
+          "completed": 9.1,
+          "gpu": 2.4937
+        },
+        {
+          "station": 17.751,
+          "cpu": 1.3,
+          "completed": 8,
+          "gpu": 2.4304
+        },
+        {
+          "station": 18.09,
+          "cpu": 1.3,
+          "completed": 7,
+          "gpu": 2.3465
+        },
+        {
+          "station": 18.43,
+          "cpu": 1.1,
+          "completed": 3.9,
+          "gpu": 2.2834
+        },
+        {
+          "station": 18.772,
+          "cpu": 1.2,
+          "completed": 4.4,
+          "gpu": 2.6375
+        },
+        {
+          "station": 19.115,
+          "cpu": 1.3,
+          "completed": 7.3,
+          "gpu": 2.576
+        },
+        {
+          "station": 19.461,
+          "cpu": 1.2,
+          "completed": 7.7,
+          "gpu": 2.4342
+        },
+        {
+          "station": 19.807,
+          "cpu": 1.5,
+          "completed": 9.3,
+          "gpu": 2.5402
+        },
+        {
+          "station": 20.155,
+          "cpu": 1.4,
+          "completed": 8.8,
+          "gpu": 2.6632
+        },
+        {
+          "station": 20.504,
+          "cpu": 1.1,
+          "completed": 4.1,
+          "gpu": 2.534
+        },
+        {
+          "station": 20.855,
+          "cpu": 1.2,
+          "completed": 4.4,
+          "gpu": 2.6576
+        },
+        {
+          "station": 21.206,
+          "cpu": 1.7,
+          "completed": 12,
+          "gpu": 2.7095
+        },
+        {
+          "station": 21.558,
+          "cpu": 1.5,
+          "completed": 7.8,
+          "gpu": 2.44
+        },
+        {
+          "station": 21.911,
+          "cpu": 1.4,
+          "completed": 19.4,
+          "gpu": 2.4281
+        },
+        {
+          "station": 22.265,
+          "cpu": 1.5,
+          "completed": 4.4,
+          "gpu": 2.2383
+        },
+        {
+          "station": 22.618,
+          "cpu": 1.3,
+          "completed": 4.3,
+          "gpu": 2.4462
+        },
+        {
+          "station": 22.972,
+          "cpu": 1.3,
+          "completed": 12,
+          "gpu": 2.4393
+        },
+        {
+          "station": 23.326,
+          "cpu": 1.4,
+          "completed": 8.7,
+          "gpu": 2.2707
+        },
+        {
+          "station": 23.68,
+          "cpu": 1.2,
+          "completed": 7.2,
+          "gpu": 2.3545
+        },
+        {
+          "station": 24.033,
+          "cpu": 1,
+          "completed": 8.8,
+          "gpu": 2.308
+        },
+        {
+          "station": 24.386,
+          "cpu": 1,
+          "completed": 3.9,
+          "gpu": 2.207
+        },
+        {
+          "station": 24.739,
+          "cpu": 1.2,
+          "completed": 4.3,
+          "gpu": 2.3792
+        },
+        {
+          "station": 25.09,
+          "cpu": 1.5,
+          "completed": 4.7,
+          "gpu": 2.4573
+        },
+        {
+          "station": 25.44,
+          "cpu": 1.1,
+          "completed": 5.4,
+          "gpu": 2.3234
+        },
+        {
+          "station": 25.789,
+          "cpu": 1.1,
+          "completed": 8.4,
+          "gpu": 2.2642
+        },
+        {
+          "station": 26.137,
+          "cpu": 0.9,
+          "completed": 9,
+          "gpu": 2.2383
+        },
+        {
+          "station": 26.484,
+          "cpu": 1.1,
+          "completed": 8.2,
+          "gpu": 2.1098
+        },
+        {
+          "station": 26.829,
+          "cpu": 0.9,
+          "completed": 3.6,
+          "gpu": 2.0058
+        },
+        {
+          "station": 27.172,
+          "cpu": 1,
+          "completed": 3.9,
+          "gpu": 2.1717
+        },
+        {
+          "station": 27.514,
+          "cpu": 1.3,
+          "completed": 10.4,
+          "gpu": 2.2162
+        },
+        {
+          "station": 27.854,
+          "cpu": 1.2,
+          "completed": 8.1,
+          "gpu": 1.9998
+        },
+        {
+          "station": 28.192,
+          "cpu": 1.1,
+          "completed": 8.3,
+          "gpu": 2.1058
+        },
+        {
+          "station": 28.529,
+          "cpu": 0.9,
+          "completed": 8.8,
+          "gpu": 2.0529
+        },
+        {
+          "station": 28.864,
+          "cpu": 1.1,
+          "completed": 3.9,
+          "gpu": 1.9662
+        },
+        {
+          "station": 29.197,
+          "cpu": 0.9,
+          "completed": 4.2,
+          "gpu": 2.0585
+        },
+        {
+          "station": 29.528,
+          "cpu": 0.9,
+          "completed": 4.3,
+          "gpu": 2.2144
+        },
+        {
+          "station": 29.858,
+          "cpu": 0.8,
+          "completed": 7,
+          "gpu": 2.0457
+        },
+        {
+          "station": 30.186,
+          "cpu": 0.9,
+          "completed": 8.2,
+          "gpu": 1.9976
+        },
+        {
+          "station": 30.513,
+          "cpu": 0.9,
+          "completed": 8.1,
+          "gpu": 1.8912
+        },
+        {
+          "station": 30.838,
+          "cpu": 0.8,
+          "completed": 8,
+          "gpu": 1.8479
+        },
+        {
+          "station": 31.162,
+          "cpu": 1.3,
+          "completed": 3.6,
+          "gpu": 1.7188
+        },
+        {
+          "station": 31.484,
+          "cpu": 1,
+          "completed": 3.6,
+          "gpu": 1.8245
+        },
+        {
+          "station": 31.805,
+          "cpu": 1,
+          "completed": 8.8,
+          "gpu": 1.8607
+        },
+        {
+          "station": 32.125,
+          "cpu": 1,
+          "completed": 18.6,
+          "gpu": 1.8171
+        },
+        {
+          "station": 32.444,
+          "cpu": 1.2,
+          "completed": 10.8,
+          "gpu": 1.7419
+        },
+        {
+          "station": 32.762,
+          "cpu": 1.3,
+          "completed": 3.9,
+          "gpu": 1.6852
+        },
+        {
+          "station": 33.08,
+          "cpu": 0.8,
+          "completed": 3.8,
+          "gpu": 1.9038
+        },
+        {
+          "station": 33.397,
+          "cpu": 1,
+          "completed": 3.8,
+          "gpu": 1.8784
+        },
+        {
+          "station": 33.713,
+          "cpu": 1.3,
+          "completed": 16.6,
+          "gpu": 1.7874
+        },
+        {
+          "station": 34.029,
+          "cpu": 1.1,
+          "completed": 7.9,
+          "gpu": 1.6464
+        },
+        {
+          "station": 34.346,
+          "cpu": 0.9,
+          "completed": 8,
+          "gpu": 1.6941
+        },
+        {
+          "station": 34.662,
+          "cpu": 0.8,
+          "completed": 3.2,
+          "gpu": 1.603
+        },
+        {
+          "station": 34.978,
+          "cpu": 0.7,
+          "completed": 3.3,
+          "gpu": 1.7124
+        },
+        {
+          "station": 35.294,
+          "cpu": 0.6,
+          "completed": 3.5,
+          "gpu": 1.8451
+        },
+        {
+          "station": 35.611,
+          "cpu": 1,
+          "completed": 3.7,
+          "gpu": 1.8924
+        },
+        {
+          "station": 35.928,
+          "cpu": 0.9,
+          "completed": 6.5,
+          "gpu": 1.8011
+        },
+        {
+          "station": 36.246,
+          "cpu": 0.9,
+          "completed": 8.2,
+          "gpu": 1.7657
+        },
+        {
+          "station": 36.565,
+          "cpu": 0.9,
+          "completed": 18.9,
+          "gpu": 1.7283
+        },
+        {
+          "station": 36.885,
+          "cpu": 1,
+          "completed": 3.4,
+          "gpu": 1.635
+        },
+        {
+          "station": 37.206,
+          "cpu": 0.9,
+          "completed": 3.8,
+          "gpu": 1.7882
+        },
+        {
+          "station": 37.528,
+          "cpu": 0.9,
+          "completed": 3.7,
+          "gpu": 1.8804
+        },
+        {
+          "station": 37.851,
+          "cpu": 1,
+          "completed": 5.6,
+          "gpu": 1.7452
+        },
+        {
+          "station": 38.176,
+          "cpu": 0.9,
+          "completed": 8.4,
+          "gpu": 1.7121
+        },
+        {
+          "station": 38.502,
+          "cpu": 1,
+          "completed": 18,
+          "gpu": 1.6599
+        },
+        {
+          "station": 38.83,
+          "cpu": 0.8,
+          "completed": 3.3,
+          "gpu": 1.5805
+        },
+        {
+          "station": 39.159,
+          "cpu": 0.6,
+          "completed": 3,
+          "gpu": 1.5634
+        },
+        {
+          "station": 39.49,
+          "cpu": 0.8,
+          "completed": 3.2,
+          "gpu": 1.7351
+        },
+        {
+          "station": 39.823,
+          "cpu": 0.6,
+          "completed": 3.1,
+          "gpu": 1.7417
+        },
+        {
+          "station": 40.158,
+          "cpu": 0.7,
+          "completed": 6.2,
+          "gpu": 1.6706
+        },
+        {
+          "station": 40.494,
+          "cpu": 0.6,
+          "completed": 7.1,
+          "gpu": 1.6378
+        },
+        {
+          "station": 40.832,
+          "cpu": 0.8,
+          "completed": 8.3,
+          "gpu": 1.526
+        },
+        {
+          "station": 41.171,
+          "cpu": 0.7,
+          "completed": 7.2,
+          "gpu": 1.5917
+        },
+        {
+          "station": 41.513,
+          "cpu": 1,
+          "completed": 3.2,
+          "gpu": 1.514
+        },
+        {
+          "station": 41.856,
+          "cpu": 0.8,
+          "completed": 3.5,
+          "gpu": 1.699
+        },
+        {
+          "station": 42.2,
+          "cpu": 0.8,
+          "completed": 3.4,
+          "gpu": 1.6944
+        },
+        {
+          "station": 42.547,
+          "cpu": 0.8,
+          "completed": 6.3,
+          "gpu": 1.6324
+        },
+        {
+          "station": 42.894,
+          "cpu": 0.7,
+          "completed": 8.2,
+          "gpu": 1.6504
+        },
+        {
+          "station": 43.243,
+          "cpu": 0.9,
+          "completed": 7.7,
+          "gpu": 1.55
+        },
+        {
+          "station": 43.593,
+          "cpu": 0.7,
+          "completed": 6.8,
+          "gpu": 1.6227
+        },
+        {
+          "station": 43.944,
+          "cpu": 0.8,
+          "completed": 3.3,
+          "gpu": 1.6079
+        },
+        {
+          "station": 44.296,
+          "cpu": 0.7,
+          "completed": 3.5,
+          "gpu": 1.662
+        },
+        {
+          "station": 44.649,
+          "cpu": 0.8,
+          "completed": 8.8,
+          "gpu": 1.6852
+        },
+        {
+          "station": 45.002,
+          "cpu": 0.8,
+          "completed": 7.4,
+          "gpu": 1.5329
+        },
+        {
+          "station": 45.356,
+          "cpu": 0.9,
+          "completed": 6.8,
+          "gpu": 1.5896
+        },
+        {
+          "station": 45.71,
+          "cpu": 0.7,
+          "completed": 7.7,
+          "gpu": 1.547
+        },
+        {
+          "station": 46.064,
+          "cpu": 0.9,
+          "completed": 3.1,
+          "gpu": 1.4631
+        },
+        {
+          "station": 46.416,
+          "cpu": 0.7,
+          "completed": 3.1,
+          "gpu": 1.6167
+        },
+        {
+          "station": 46.692,
+          "cpu": 0.8,
+          "completed": 3.4,
+          "gpu": 1.6471
+        },
+        {
+          "station": 46.844,
+          "cpu": 0.9,
+          "completed": 3.4,
+          "gpu": 1.7027
+        },
+        {
+          "station": 46.921,
+          "cpu": 0.8,
+          "completed": 6.8,
+          "gpu": 1.5857
+        }
+      ],
+      "view": [
+        1920,
+        1080
+      ],
+      "submitMS": {
+        "count": 144,
+        "p50": 1.2,
+        "p95": 1.6,
+        "max": 2.3
+      },
+      "completedMS": {
+        "count": 144,
+        "p50": 6.5,
+        "p95": 18.6,
+        "max": 25.7
+      },
+      "gpuMS": {
+        "count": 144,
+        "p50": 2.308,
+        "p95": 2.8418,
+        "max": 14.7349
+      }
+    },
+    {
+      "timerExtension": true,
+      "initializationMS": 2786,
+      "render": [
+        2560,
+        1440
+      ],
+      "quality": "high",
+      "drawCalls": 427,
+      "trianglesPerFrame": 2481477,
+      "textures": 66,
+      "programs": 31,
+      "samples": [
+        {
+          "station": -0.468,
+          "cpu": 1.8,
+          "completed": 5.8,
+          "gpu": 3.7838
+        },
+        {
+          "station": -0.119,
+          "cpu": 1.4,
+          "completed": 22,
+          "gpu": 14.9359
+        },
+        {
+          "station": 0.235,
+          "cpu": 2.1,
+          "completed": 26.5,
+          "gpu": 14.7944
+        },
+        {
+          "station": 0.589,
+          "cpu": 1.6,
+          "completed": 8.3,
+          "gpu": 7.1776
+        },
+        {
+          "station": 0.943,
+          "cpu": 1.4,
+          "completed": 5.5,
+          "gpu": 3.9899
+        },
+        {
+          "station": 1.296,
+          "cpu": 1.3,
+          "completed": 5.6,
+          "gpu": 3.9078
+        },
+        {
+          "station": 1.649,
+          "cpu": 1.8,
+          "completed": 14,
+          "gpu": 11.337
+        },
+        {
+          "station": 2.001,
+          "cpu": 1.8,
+          "completed": 34.1,
+          "gpu": 7.9782
+        },
+        {
+          "station": 2.352,
+          "cpu": 1.8,
+          "completed": 6.4,
+          "gpu": 5.0666
+        },
+        {
+          "station": 2.702,
+          "cpu": 1.5,
+          "completed": 6.4,
+          "gpu": 4.4481
+        },
+        {
+          "station": 3.05,
+          "cpu": 1.7,
+          "completed": 24.7,
+          "gpu": 14.685
+        },
+        {
+          "station": 3.398,
+          "cpu": 1.3,
+          "completed": 25.3,
+          "gpu": 3.8671
+        },
+        {
+          "station": 3.744,
+          "cpu": 1.6,
+          "completed": 5.8,
+          "gpu": 3.5438
+        },
+        {
+          "station": 4.088,
+          "cpu": 1.3,
+          "completed": 23.8,
+          "gpu": 3.8101
+        },
+        {
+          "station": 4.431,
+          "cpu": 1.4,
+          "completed": 25.2,
+          "gpu": 3.887
+        },
+        {
+          "station": 4.773,
+          "cpu": 1.5,
+          "completed": 5.7,
+          "gpu": 3.4054
+        },
+        {
+          "station": 5.112,
+          "cpu": 1.4,
+          "completed": 20.8,
+          "gpu": 3.4126
+        },
+        {
+          "station": 5.45,
+          "cpu": 1.3,
+          "completed": 25.6,
+          "gpu": 3.9394
+        },
+        {
+          "station": 5.786,
+          "cpu": 1.7,
+          "completed": 5.8,
+          "gpu": 3.4033
+        },
+        {
+          "station": 6.12,
+          "cpu": 1.4,
+          "completed": 5.9,
+          "gpu": 3.8952
+        },
+        {
+          "station": 6.453,
+          "cpu": 1.5,
+          "completed": 17.7,
+          "gpu": 13.5197
+        },
+        {
+          "station": 6.784,
+          "cpu": 1.3,
+          "completed": 25.3,
+          "gpu": 3.8345
+        },
+        {
+          "station": 7.113,
+          "cpu": 1.7,
+          "completed": 5.9,
+          "gpu": 3.3122
+        },
+        {
+          "station": 7.441,
+          "cpu": 1.4,
+          "completed": 18.2,
+          "gpu": 13.6857
+        },
+        {
+          "station": 7.767,
+          "cpu": 1.5,
+          "completed": 26.6,
+          "gpu": 7.72
+        },
+        {
+          "station": 8.091,
+          "cpu": 1.3,
+          "completed": 5.7,
+          "gpu": 3.1726
+        },
+        {
+          "station": 8.414,
+          "cpu": 1.6,
+          "completed": 6,
+          "gpu": 3.8206
+        },
+        {
+          "station": 8.736,
+          "cpu": 1.5,
+          "completed": 6.7,
+          "gpu": 3.4309
+        },
+        {
+          "station": 9.057,
+          "cpu": 1.5,
+          "completed": 7.5,
+          "gpu": 3.2442
+        },
+        {
+          "station": 9.377,
+          "cpu": 1.4,
+          "completed": 9.8,
+          "gpu": 3.3418
+        },
+        {
+          "station": 9.696,
+          "cpu": 1.7,
+          "completed": 10.3,
+          "gpu": 3.4981
+        },
+        {
+          "station": 10.014,
+          "cpu": 1.3,
+          "completed": 5.3,
+          "gpu": 3.4458
+        },
+        {
+          "station": 10.331,
+          "cpu": 1.2,
+          "completed": 5.8,
+          "gpu": 3.4196
+        },
+        {
+          "station": 10.648,
+          "cpu": 1.1,
+          "completed": 5.8,
+          "gpu": 3.7413
+        },
+        {
+          "station": 10.964,
+          "cpu": 1.5,
+          "completed": 18.8,
+          "gpu": 14.062
+        },
+        {
+          "station": 11.28,
+          "cpu": 1.3,
+          "completed": 20.1,
+          "gpu": 14.1059
+        },
+        {
+          "station": 11.596,
+          "cpu": 1.5,
+          "completed": 5.7,
+          "gpu": 3.4981
+        },
+        {
+          "station": 11.912,
+          "cpu": 1.3,
+          "completed": 6.1,
+          "gpu": 3.8132
+        },
+        {
+          "station": 12.229,
+          "cpu": 0.9,
+          "completed": 5.8,
+          "gpu": 3.7758
+        },
+        {
+          "station": 12.545,
+          "cpu": 1.2,
+          "completed": 13.6,
+          "gpu": 3.6173
+        },
+        {
+          "station": 12.862,
+          "cpu": 1.3,
+          "completed": 20.1,
+          "gpu": 3.5755
+        },
+        {
+          "station": 13.18,
+          "cpu": 1.2,
+          "completed": 13.5,
+          "gpu": 6.5564
+        },
+        {
+          "station": 13.498,
+          "cpu": 1.4,
+          "completed": 6.2,
+          "gpu": 3.3785
+        },
+        {
+          "station": 13.817,
+          "cpu": 1.4,
+          "completed": 5.9,
+          "gpu": 3.7336
+        },
+        {
+          "station": 14.137,
+          "cpu": 1.5,
+          "completed": 6.1,
+          "gpu": 3.7366
+        },
+        {
+          "station": 14.459,
+          "cpu": 1,
+          "completed": 11.7,
+          "gpu": 3.5669
+        },
+        {
+          "station": 14.781,
+          "cpu": 1.5,
+          "completed": 20.4,
+          "gpu": 3.5503
+        },
+        {
+          "station": 15.105,
+          "cpu": 1.5,
+          "completed": 13.1,
+          "gpu": 3.3864
+        },
+        {
+          "station": 15.43,
+          "cpu": 1.6,
+          "completed": 5.7,
+          "gpu": 3.3234
+        },
+        {
+          "station": 15.757,
+          "cpu": 1.3,
+          "completed": 5.7,
+          "gpu": 3.7181
+        },
+        {
+          "station": 16.085,
+          "cpu": 1.1,
+          "completed": 21.1,
+          "gpu": 13.9918
+        },
+        {
+          "station": 16.415,
+          "cpu": 1.8,
+          "completed": 20.9,
+          "gpu": 14.2618
+        },
+        {
+          "station": 16.746,
+          "cpu": 1.5,
+          "completed": 5.6,
+          "gpu": 3.4215
+        },
+        {
+          "station": 17.08,
+          "cpu": 1.3,
+          "completed": 5.6,
+          "gpu": 3.7201
+        },
+        {
+          "station": 17.415,
+          "cpu": 1,
+          "completed": 10.2,
+          "gpu": 3.7328
+        },
+        {
+          "station": 17.751,
+          "cpu": 1.2,
+          "completed": 18.7,
+          "gpu": 14.1687
+        },
+        {
+          "station": 18.09,
+          "cpu": 1.5,
+          "completed": 14.1,
+          "gpu": 7.0681
+        },
+        {
+          "station": 18.43,
+          "cpu": 1.6,
+          "completed": 6.2,
+          "gpu": 3.4252
+        },
+        {
+          "station": 18.772,
+          "cpu": 1.4,
+          "completed": 6.2,
+          "gpu": 3.9477
+        },
+        {
+          "station": 19.115,
+          "cpu": 1.4,
+          "completed": 18.9,
+          "gpu": 14.1484
+        },
+        {
+          "station": 19.461,
+          "cpu": 1,
+          "completed": 19.3,
+          "gpu": 14.2812
+        },
+        {
+          "station": 19.807,
+          "cpu": 1.6,
+          "completed": 6.3,
+          "gpu": 3.6608
+        },
+        {
+          "station": 20.155,
+          "cpu": 1.3,
+          "completed": 6.2,
+          "gpu": 4.1489
+        },
+        {
+          "station": 20.504,
+          "cpu": 1.4,
+          "completed": 6.4,
+          "gpu": 4.2214
+        },
+        {
+          "station": 20.855,
+          "cpu": 1.2,
+          "completed": 21.3,
+          "gpu": 14.7116
+        },
+        {
+          "station": 21.206,
+          "cpu": 1.6,
+          "completed": 21.1,
+          "gpu": 14.5427
+        },
+        {
+          "station": 21.558,
+          "cpu": 1.5,
+          "completed": 6,
+          "gpu": 3.574
+        },
+        {
+          "station": 21.911,
+          "cpu": 1.3,
+          "completed": 5.7,
+          "gpu": 3.8124
+        },
+        {
+          "station": 22.265,
+          "cpu": 1.1,
+          "completed": 18.7,
+          "gpu": 3.5698
+        },
+        {
+          "station": 22.618,
+          "cpu": 1.4,
+          "completed": 9.6,
+          "gpu": 3.4121
+        },
+        {
+          "station": 22.972,
+          "cpu": 1.6,
+          "completed": 9.6,
+          "gpu": 3.4527
+        },
+        {
+          "station": 23.326,
+          "cpu": 1.3,
+          "completed": 5.5,
+          "gpu": 3.3764
+        },
+        {
+          "station": 23.68,
+          "cpu": 1.1,
+          "completed": 6.3,
+          "gpu": 3.6879
+        },
+        {
+          "station": 24.033,
+          "cpu": 1.3,
+          "completed": 5.7,
+          "gpu": 3.7404
+        },
+        {
+          "station": 24.386,
+          "cpu": 1.1,
+          "completed": 5.7,
+          "gpu": 3.7582
+        },
+        {
+          "station": 24.739,
+          "cpu": 1.4,
+          "completed": 7.8,
+          "gpu": 3.4869
+        },
+        {
+          "station": 25.09,
+          "cpu": 1.1,
+          "completed": 9.2,
+          "gpu": 3.2587
+        },
+        {
+          "station": 25.44,
+          "cpu": 1.2,
+          "completed": 10.3,
+          "gpu": 3.2916
+        },
+        {
+          "station": 25.789,
+          "cpu": 1,
+          "completed": 9.7,
+          "gpu": 3.2259
+        },
+        {
+          "station": 26.137,
+          "cpu": 1.2,
+          "completed": 5.1,
+          "gpu": 3.0748
+        },
+        {
+          "station": 26.484,
+          "cpu": 1,
+          "completed": 5,
+          "gpu": 3.3517
+        },
+        {
+          "station": 26.829,
+          "cpu": 1,
+          "completed": 8.1,
+          "gpu": 3.2245
+        },
+        {
+          "station": 27.172,
+          "cpu": 0.9,
+          "completed": 8.8,
+          "gpu": 3.0442
+        },
+        {
+          "station": 27.514,
+          "cpu": 1.1,
+          "completed": 9.4,
+          "gpu": 3.1266
+        },
+        {
+          "station": 27.854,
+          "cpu": 0.9,
+          "completed": 9.7,
+          "gpu": 3.1888
+        },
+        {
+          "station": 28.192,
+          "cpu": 1.2,
+          "completed": 5.1,
+          "gpu": 3.0708
+        },
+        {
+          "station": 28.529,
+          "cpu": 1.1,
+          "completed": 5,
+          "gpu": 3.1458
+        },
+        {
+          "station": 28.864,
+          "cpu": 1.2,
+          "completed": 5.3,
+          "gpu": 3.39
+        },
+        {
+          "station": 29.197,
+          "cpu": 1.1,
+          "completed": 13.5,
+          "gpu": 3.2073
+        },
+        {
+          "station": 29.528,
+          "cpu": 1.3,
+          "completed": 19.5,
+          "gpu": 2.8594
+        },
+        {
+          "station": 29.858,
+          "cpu": 0.9,
+          "completed": 9.4,
+          "gpu": 2.9833
+        },
+        {
+          "station": 30.186,
+          "cpu": 1.1,
+          "completed": 4.5,
+          "gpu": 2.7691
+        },
+        {
+          "station": 30.513,
+          "cpu": 0.8,
+          "completed": 4.3,
+          "gpu": 2.7494
+        },
+        {
+          "station": 30.838,
+          "cpu": 1.1,
+          "completed": 5.1,
+          "gpu": 2.9678
+        },
+        {
+          "station": 31.162,
+          "cpu": 0.9,
+          "completed": 4.6,
+          "gpu": 2.8501
+        },
+        {
+          "station": 31.484,
+          "cpu": 1.1,
+          "completed": 7.8,
+          "gpu": 2.7616
+        },
+        {
+          "station": 31.805,
+          "cpu": 1.2,
+          "completed": 8.5,
+          "gpu": 2.7306
+        },
+        {
+          "station": 32.125,
+          "cpu": 0.5,
+          "completed": 9,
+          "gpu": 2.7316
+        },
+        {
+          "station": 32.444,
+          "cpu": 0.9,
+          "completed": 9.2,
+          "gpu": 2.5847
+        },
+        {
+          "station": 32.762,
+          "cpu": 0.9,
+          "completed": 4.2,
+          "gpu": 2.4584
+        },
+        {
+          "station": 33.08,
+          "cpu": 1.1,
+          "completed": 4.7,
+          "gpu": 2.6312
+        },
+        {
+          "station": 33.397,
+          "cpu": 0.7,
+          "completed": 4.4,
+          "gpu": 2.7765
+        },
+        {
+          "station": 33.713,
+          "cpu": 1,
+          "completed": 10.9,
+          "gpu": 2.6598
+        },
+        {
+          "station": 34.029,
+          "cpu": 0.7,
+          "completed": 10,
+          "gpu": 3.5478
+        },
+        {
+          "station": 34.346,
+          "cpu": 1,
+          "completed": 9,
+          "gpu": 3.4949
+        },
+        {
+          "station": 34.662,
+          "cpu": 0.8,
+          "completed": 8.7,
+          "gpu": 2.5491
+        },
+        {
+          "station": 34.978,
+          "cpu": 0.9,
+          "completed": 4.3,
+          "gpu": 2.4439
+        },
+        {
+          "station": 35.294,
+          "cpu": 1,
+          "completed": 4.6,
+          "gpu": 2.713
+        },
+        {
+          "station": 35.611,
+          "cpu": 0.9,
+          "completed": 4.7,
+          "gpu": 3.005
+        },
+        {
+          "station": 35.928,
+          "cpu": 0.7,
+          "completed": 18.6,
+          "gpu": 3.4516
+        },
+        {
+          "station": 36.246,
+          "cpu": 0.9,
+          "completed": 8.7,
+          "gpu": 2.6524
+        },
+        {
+          "station": 36.565,
+          "cpu": 0.6,
+          "completed": 9.2,
+          "gpu": 3.4697
+        },
+        {
+          "station": 36.885,
+          "cpu": 1.3,
+          "completed": 5.2,
+          "gpu": 2.4476
+        },
+        {
+          "station": 37.206,
+          "cpu": 0.7,
+          "completed": 4.5,
+          "gpu": 2.7178
+        },
+        {
+          "station": 37.528,
+          "cpu": 0.9,
+          "completed": 4.6,
+          "gpu": 2.7966
+        },
+        {
+          "station": 37.851,
+          "cpu": 0.7,
+          "completed": 9.2,
+          "gpu": 2.663
+        },
+        {
+          "station": 38.176,
+          "cpu": 0.9,
+          "completed": 8.1,
+          "gpu": 2.6185
+        },
+        {
+          "station": 38.502,
+          "cpu": 0.9,
+          "completed": 8.4,
+          "gpu": 2.5607
+        },
+        {
+          "station": 38.83,
+          "cpu": 1.3,
+          "completed": 8.6,
+          "gpu": 2.5121
+        },
+        {
+          "station": 39.159,
+          "cpu": 1,
+          "completed": 4.3,
+          "gpu": 2.3702
+        },
+        {
+          "station": 39.49,
+          "cpu": 1,
+          "completed": 4.4,
+          "gpu": 2.6021
+        },
+        {
+          "station": 39.823,
+          "cpu": 0.5,
+          "completed": 12.7,
+          "gpu": 2.5919
+        },
+        {
+          "station": 40.158,
+          "cpu": 1.1,
+          "completed": 8.5,
+          "gpu": 2.5135
+        },
+        {
+          "station": 40.494,
+          "cpu": 1,
+          "completed": 8.5,
+          "gpu": 2.566
+        },
+        {
+          "station": 40.832,
+          "cpu": 0.9,
+          "completed": 7.8,
+          "gpu": 2.3952
+        },
+        {
+          "station": 41.171,
+          "cpu": 1.2,
+          "completed": 4.5,
+          "gpu": 2.307
+        },
+        {
+          "station": 41.513,
+          "cpu": 1,
+          "completed": 4.3,
+          "gpu": 2.4873
+        },
+        {
+          "station": 41.856,
+          "cpu": 0.8,
+          "completed": 4.6,
+          "gpu": 2.6581
+        },
+        {
+          "station": 42.2,
+          "cpu": 1.3,
+          "completed": 12.3,
+          "gpu": 2.4962
+        },
+        {
+          "station": 42.547,
+          "cpu": 1,
+          "completed": 8.6,
+          "gpu": 2.4692
+        },
+        {
+          "station": 42.894,
+          "cpu": 0.8,
+          "completed": 8.8,
+          "gpu": 2.5161
+        },
+        {
+          "station": 43.243,
+          "cpu": 1,
+          "completed": 8.4,
+          "gpu": 2.4624
+        },
+        {
+          "station": 43.593,
+          "cpu": 1.5,
+          "completed": 4.7,
+          "gpu": 2.3997
+        },
+        {
+          "station": 43.944,
+          "cpu": 0.9,
+          "completed": 4.5,
+          "gpu": 2.6868
+        },
+        {
+          "station": 44.296,
+          "cpu": 0.7,
+          "completed": 4.2,
+          "gpu": 2.699
+        },
+        {
+          "station": 44.649,
+          "cpu": 0.9,
+          "completed": 7.5,
+          "gpu": 2.5891
+        },
+        {
+          "station": 45.002,
+          "cpu": 1,
+          "completed": 8.7,
+          "gpu": 2.4943
+        },
+        {
+          "station": 45.356,
+          "cpu": 1,
+          "completed": 9.5,
+          "gpu": 2.4396
+        },
+        {
+          "station": 45.71,
+          "cpu": 0.9,
+          "completed": 8.8,
+          "gpu": 2.4031
+        },
+        {
+          "station": 46.064,
+          "cpu": 1.2,
+          "completed": 4.3,
+          "gpu": 2.269
+        },
+        {
+          "station": 46.416,
+          "cpu": 0.8,
+          "completed": 4.5,
+          "gpu": 2.4713
+        },
+        {
+          "station": 46.692,
+          "cpu": 0.7,
+          "completed": 4.4,
+          "gpu": 2.6123
+        },
+        {
+          "station": 46.844,
+          "cpu": 0.8,
+          "completed": 7.2,
+          "gpu": 2.517
+        },
+        {
+          "station": 46.921,
+          "cpu": 0.8,
+          "completed": 8,
+          "gpu": 2.4251
+        }
+      ],
+      "view": [
+        2560,
+        1440
+      ],
+      "submitMS": {
+        "count": 144,
+        "p50": 1.2,
+        "p95": 1.7,
+        "max": 2.1
+      },
+      "completedMS": {
+        "count": 144,
+        "p50": 8,
+        "p95": 24.7,
+        "max": 34.1
+      },
+      "gpuMS": {
+        "count": 144,
+        "p50": 3.4033,
+        "p95": 14.1687,
+        "max": 14.9359
+      }
+    },
+    {
+      "timerExtension": true,
+      "initializationMS": 2960,
+      "render": [
+        3840,
+        2160
+      ],
+      "quality": "ultra",
+      "drawCalls": 427,
+      "trianglesPerFrame": 2481477,
+      "textures": 66,
+      "programs": 31,
+      "samples": [
+        {
+          "station": -0.468,
+          "cpu": 2,
+          "completed": 9.5,
+          "gpu": 8.1293
+        },
+        {
+          "station": -0.119,
+          "cpu": 1.9,
+          "completed": 18,
+          "gpu": 15.1446
+        },
+        {
+          "station": 0.235,
+          "cpu": 1.9,
+          "completed": 29.8,
+          "gpu": 19.4495
+        },
+        {
+          "station": 0.589,
+          "cpu": 1.5,
+          "completed": 22.9,
+          "gpu": 11.7617
+        },
+        {
+          "station": 0.943,
+          "cpu": 1.8,
+          "completed": 10,
+          "gpu": 8.0321
+        },
+        {
+          "station": 1.296,
+          "cpu": 1.8,
+          "completed": 9.9,
+          "gpu": 7.4137
+        },
+        {
+          "station": 1.649,
+          "cpu": 1.5,
+          "completed": 17.8,
+          "gpu": 16.8809
+        },
+        {
+          "station": 2.001,
+          "cpu": 1.9,
+          "completed": 38.6,
+          "gpu": 11.7948
+        },
+        {
+          "station": 2.352,
+          "cpu": 1.8,
+          "completed": 10.2,
+          "gpu": 7.2806
+        },
+        {
+          "station": 2.702,
+          "cpu": 2,
+          "completed": 33.4,
+          "gpu": 18.4506
+        },
+        {
+          "station": 3.05,
+          "cpu": 1.4,
+          "completed": 19.6,
+          "gpu": 7.5954
+        },
+        {
+          "station": 3.398,
+          "cpu": 1.5,
+          "completed": 9,
+          "gpu": 6.876
+        },
+        {
+          "station": 3.744,
+          "cpu": 1.1,
+          "completed": 21.7,
+          "gpu": 17.2738
+        },
+        {
+          "station": 4.088,
+          "cpu": 1.2,
+          "completed": 29.7,
+          "gpu": 10.9338
+        },
+        {
+          "station": 4.431,
+          "cpu": 1.3,
+          "completed": 9,
+          "gpu": 6.8099
+        },
+        {
+          "station": 4.773,
+          "cpu": 1.2,
+          "completed": 8.7,
+          "gpu": 6.7776
+        },
+        {
+          "station": 5.112,
+          "cpu": 1.1,
+          "completed": 17.5,
+          "gpu": 15.6074
+        },
+        {
+          "station": 5.45,
+          "cpu": 1.2,
+          "completed": 34.9,
+          "gpu": 18.3878
+        },
+        {
+          "station": 5.786,
+          "cpu": 1.1,
+          "completed": 8.9,
+          "gpu": 6.9991
+        },
+        {
+          "station": 6.12,
+          "cpu": 1.3,
+          "completed": 16.4,
+          "gpu": 14.6144
+        },
+        {
+          "station": 6.453,
+          "cpu": 1.2,
+          "completed": 23.8,
+          "gpu": 17.8113
+        },
+        {
+          "station": 6.784,
+          "cpu": 1,
+          "completed": 17.4,
+          "gpu": 10.6508
+        },
+        {
+          "station": 7.113,
+          "cpu": 1.4,
+          "completed": 8.4,
+          "gpu": 6.4214
+        },
+        {
+          "station": 7.441,
+          "cpu": 1.3,
+          "completed": 22.9,
+          "gpu": 16.7124
+        },
+        {
+          "station": 7.767,
+          "cpu": 1.4,
+          "completed": 24.5,
+          "gpu": 18.0838
+        },
+        {
+          "station": 8.091,
+          "cpu": 1.4,
+          "completed": 8.8,
+          "gpu": 6.5789
+        },
+        {
+          "station": 8.414,
+          "cpu": 1.6,
+          "completed": 9.2,
+          "gpu": 6.5006
+        },
+        {
+          "station": 8.736,
+          "cpu": 1.1,
+          "completed": 25.3,
+          "gpu": 16.2256
+        },
+        {
+          "station": 9.057,
+          "cpu": 1.5,
+          "completed": 23,
+          "gpu": 17.1818
+        },
+        {
+          "station": 9.377,
+          "cpu": 1.1,
+          "completed": 8.4,
+          "gpu": 6.4528
+        },
+        {
+          "station": 9.696,
+          "cpu": 1.7,
+          "completed": 25.8,
+          "gpu": 16.3565
+        },
+        {
+          "station": 10.014,
+          "cpu": 1.8,
+          "completed": 24.3,
+          "gpu": 18.0446
+        },
+        {
+          "station": 10.331,
+          "cpu": 1.3,
+          "completed": 8.6,
+          "gpu": 6.6565
+        },
+        {
+          "station": 10.648,
+          "cpu": 1.2,
+          "completed": 9,
+          "gpu": 6.3784
+        },
+        {
+          "station": 10.964,
+          "cpu": 1.1,
+          "completed": 24.1,
+          "gpu": 16.6171
+        },
+        {
+          "station": 11.28,
+          "cpu": 1.1,
+          "completed": 23.8,
+          "gpu": 18.3385
+        },
+        {
+          "station": 11.596,
+          "cpu": 1.1,
+          "completed": 8.9,
+          "gpu": 7.0763
+        },
+        {
+          "station": 11.912,
+          "cpu": 1.2,
+          "completed": 8.9,
+          "gpu": 6.648
+        },
+        {
+          "station": 12.229,
+          "cpu": 1.2,
+          "completed": 21.2,
+          "gpu": 16.9185
+        },
+        {
+          "station": 12.545,
+          "cpu": 1.4,
+          "completed": 25.7,
+          "gpu": 18.3779
+        },
+        {
+          "station": 12.862,
+          "cpu": 1.5,
+          "completed": 9,
+          "gpu": 6.9078
+        },
+        {
+          "station": 13.18,
+          "cpu": 1.1,
+          "completed": 9,
+          "gpu": 6.7244
+        },
+        {
+          "station": 13.498,
+          "cpu": 1.4,
+          "completed": 20.8,
+          "gpu": 16.4844
+        },
+        {
+          "station": 13.817,
+          "cpu": 1.1,
+          "completed": 24.2,
+          "gpu": 18.159
+        },
+        {
+          "station": 14.137,
+          "cpu": 1.5,
+          "completed": 9,
+          "gpu": 6.8386
+        },
+        {
+          "station": 14.459,
+          "cpu": 1.1,
+          "completed": 8.9,
+          "gpu": 6.5379
+        },
+        {
+          "station": 14.781,
+          "cpu": 1.4,
+          "completed": 20.9,
+          "gpu": 16.8741
+        },
+        {
+          "station": 15.105,
+          "cpu": 1.4,
+          "completed": 24.8,
+          "gpu": 18.5246
+        },
+        {
+          "station": 15.43,
+          "cpu": 1.2,
+          "completed": 8.8,
+          "gpu": 6.9348
+        },
+        {
+          "station": 15.757,
+          "cpu": 1.4,
+          "completed": 9.6,
+          "gpu": 7.2666
+        },
+        {
+          "station": 16.085,
+          "cpu": 1.1,
+          "completed": 21.7,
+          "gpu": 16.5874
+        },
+        {
+          "station": 16.415,
+          "cpu": 1.3,
+          "completed": 24.7,
+          "gpu": 18.6646
+        },
+        {
+          "station": 16.746,
+          "cpu": 1.4,
+          "completed": 9.1,
+          "gpu": 7.1958
+        },
+        {
+          "station": 17.08,
+          "cpu": 1,
+          "completed": 8.4,
+          "gpu": 6.6569
+        },
+        {
+          "station": 17.415,
+          "cpu": 1.1,
+          "completed": 23.1,
+          "gpu": 17.756
+        },
+        {
+          "station": 17.751,
+          "cpu": 1,
+          "completed": 29.2,
+          "gpu": 20.78
+        },
+        {
+          "station": 18.09,
+          "cpu": 1.1,
+          "completed": 13.2,
+          "gpu": 9.5841
+        },
+        {
+          "station": 18.43,
+          "cpu": 1,
+          "completed": 29.4,
+          "gpu": 20.5713
+        },
+        {
+          "station": 18.772,
+          "cpu": 1.4,
+          "completed": 30.8,
+          "gpu": 21.268
+        },
+        {
+          "station": 19.115,
+          "cpu": 1.1,
+          "completed": 13.5,
+          "gpu": 9.87
+        },
+        {
+          "station": 19.461,
+          "cpu": 1,
+          "completed": 22.6,
+          "gpu": 18.9102
+        },
+        {
+          "station": 19.807,
+          "cpu": 1.5,
+          "completed": 30.8,
+          "gpu": 21.6496
+        },
+        {
+          "station": 20.155,
+          "cpu": 1.2,
+          "completed": 23.4,
+          "gpu": 13.865
+        },
+        {
+          "station": 20.504,
+          "cpu": 1,
+          "completed": 12.1,
+          "gpu": 10.2327
+        },
+        {
+          "station": 20.855,
+          "cpu": 0.9,
+          "completed": 22.4,
+          "gpu": 19.1439
+        },
+        {
+          "station": 21.206,
+          "cpu": 1.5,
+          "completed": 30.7,
+          "gpu": 21.6369
+        },
+        {
+          "station": 21.558,
+          "cpu": 1.3,
+          "completed": 23,
+          "gpu": 13.6164
+        },
+        {
+          "station": 21.911,
+          "cpu": 1.1,
+          "completed": 12.8,
+          "gpu": 9.9362
+        },
+        {
+          "station": 22.265,
+          "cpu": 1.1,
+          "completed": 21,
+          "gpu": 18.5403
+        },
+        {
+          "station": 22.618,
+          "cpu": 1.3,
+          "completed": 29.1,
+          "gpu": 21.1284
+        },
+        {
+          "station": 22.972,
+          "cpu": 1,
+          "completed": 22,
+          "gpu": 12.9748
+        },
+        {
+          "station": 23.326,
+          "cpu": 1.5,
+          "completed": 9,
+          "gpu": 6.864
+        },
+        {
+          "station": 23.68,
+          "cpu": 1.3,
+          "completed": 23.4,
+          "gpu": 17.0978
+        },
+        {
+          "station": 24.033,
+          "cpu": 1.2,
+          "completed": 25.7,
+          "gpu": 18.6531
+        },
+        {
+          "station": 24.386,
+          "cpu": 1.3,
+          "completed": 9,
+          "gpu": 6.94
+        },
+        {
+          "station": 24.739,
+          "cpu": 1.2,
+          "completed": 27,
+          "gpu": 16.6936
+        },
+        {
+          "station": 25.09,
+          "cpu": 1.3,
+          "completed": 24.2,
+          "gpu": 17.9554
+        },
+        {
+          "station": 25.44,
+          "cpu": 1.3,
+          "completed": 8.9,
+          "gpu": 6.8805
+        },
+        {
+          "station": 25.789,
+          "cpu": 1.1,
+          "completed": 16.6,
+          "gpu": 14.4316
+        },
+        {
+          "station": 26.137,
+          "cpu": 1.3,
+          "completed": 22.4,
+          "gpu": 17.7237
+        },
+        {
+          "station": 26.484,
+          "cpu": 0.9,
+          "completed": 17.5,
+          "gpu": 10.439
+        },
+        {
+          "station": 26.829,
+          "cpu": 1,
+          "completed": 8.5,
+          "gpu": 6.3045
+        },
+        {
+          "station": 27.172,
+          "cpu": 1.2,
+          "completed": 24.2,
+          "gpu": 16.1554
+        },
+        {
+          "station": 27.514,
+          "cpu": 1.1,
+          "completed": 24.6,
+          "gpu": 17.9797
+        },
+        {
+          "station": 27.854,
+          "cpu": 1.2,
+          "completed": 8.4,
+          "gpu": 6.635
+        },
+        {
+          "station": 28.192,
+          "cpu": 1.2,
+          "completed": 8.5,
+          "gpu": 6.1724
+        },
+        {
+          "station": 28.529,
+          "cpu": 1,
+          "completed": 20.5,
+          "gpu": 16.5388
+        },
+        {
+          "station": 28.864,
+          "cpu": 1.3,
+          "completed": 24.4,
+          "gpu": 17.9311
+        },
+        {
+          "station": 29.197,
+          "cpu": 1.1,
+          "completed": 8.6,
+          "gpu": 6.4761
+        },
+        {
+          "station": 29.528,
+          "cpu": 0.9,
+          "completed": 16.7,
+          "gpu": 14.413
+        },
+        {
+          "station": 29.858,
+          "cpu": 0.9,
+          "completed": 22.8,
+          "gpu": 17.0456
+        },
+        {
+          "station": 30.186,
+          "cpu": 0.9,
+          "completed": 17.3,
+          "gpu": 9.9315
+        },
+        {
+          "station": 30.513,
+          "cpu": 0.7,
+          "completed": 7.4,
+          "gpu": 5.6884
+        },
+        {
+          "station": 30.838,
+          "cpu": 1,
+          "completed": 16.2,
+          "gpu": 14.5792
+        },
+        {
+          "station": 31.162,
+          "cpu": 0.8,
+          "completed": 22,
+          "gpu": 16.3952
+        },
+        {
+          "station": 31.484,
+          "cpu": 0.7,
+          "completed": 16.4,
+          "gpu": 9.3734
+        },
+        {
+          "station": 31.805,
+          "cpu": 0.6,
+          "completed": 7.1,
+          "gpu": 5.4617
+        },
+        {
+          "station": 32.125,
+          "cpu": 0.9,
+          "completed": 25.6,
+          "gpu": 15.4537
+        },
+        {
+          "station": 32.444,
+          "cpu": 1,
+          "completed": 22.4,
+          "gpu": 16.5444
+        },
+        {
+          "station": 32.762,
+          "cpu": 1.2,
+          "completed": 7.5,
+          "gpu": 5.4884
+        },
+        {
+          "station": 33.08,
+          "cpu": 1.1,
+          "completed": 26.2,
+          "gpu": 15.1911
+        },
+        {
+          "station": 33.397,
+          "cpu": 0.9,
+          "completed": 23.1,
+          "gpu": 16.7012
+        },
+        {
+          "station": 33.713,
+          "cpu": 1,
+          "completed": 7,
+          "gpu": 5.3195
+        },
+        {
+          "station": 34.029,
+          "cpu": 0.7,
+          "completed": 15.7,
+          "gpu": 13.6343
+        },
+        {
+          "station": 34.346,
+          "cpu": 0.8,
+          "completed": 21.4,
+          "gpu": 16.2549
+        },
+        {
+          "station": 34.662,
+          "cpu": 0.6,
+          "completed": 15.9,
+          "gpu": 9.2612
+        },
+        {
+          "station": 34.978,
+          "cpu": 1.1,
+          "completed": 7.4,
+          "gpu": 5.2222
+        },
+        {
+          "station": 35.294,
+          "cpu": 1.2,
+          "completed": 7.9,
+          "gpu": 5.8561
+        },
+        {
+          "station": 35.611,
+          "cpu": 0.6,
+          "completed": 22.3,
+          "gpu": 15.4092
+        },
+        {
+          "station": 35.928,
+          "cpu": 1,
+          "completed": 23.5,
+          "gpu": 16.3856
+        },
+        {
+          "station": 36.246,
+          "cpu": 0.7,
+          "completed": 7,
+          "gpu": 5.7263
+        },
+        {
+          "station": 36.565,
+          "cpu": 0.4,
+          "completed": 6.4,
+          "gpu": 5.1065
+        },
+        {
+          "station": 36.885,
+          "cpu": 0.7,
+          "completed": 7.7,
+          "gpu": 5.8886
+        },
+        {
+          "station": 37.206,
+          "cpu": 0.8,
+          "completed": 19.3,
+          "gpu": 15.2495
+        },
+        {
+          "station": 37.528,
+          "cpu": 0.7,
+          "completed": 23.1,
+          "gpu": 16.3227
+        },
+        {
+          "station": 37.851,
+          "cpu": 0.5,
+          "completed": 6.7,
+          "gpu": 5.4134
+        },
+        {
+          "station": 38.176,
+          "cpu": 0.7,
+          "completed": 6.7,
+          "gpu": 5.0153
+        },
+        {
+          "station": 38.502,
+          "cpu": 0.4,
+          "completed": 7.2,
+          "gpu": 5.6939
+        },
+        {
+          "station": 38.83,
+          "cpu": 0.6,
+          "completed": 19.9,
+          "gpu": 15.3089
+        },
+        {
+          "station": 39.159,
+          "cpu": 0.5,
+          "completed": 22.1,
+          "gpu": 16.2516
+        },
+        {
+          "station": 39.49,
+          "cpu": 0.7,
+          "completed": 6.8,
+          "gpu": 5.2537
+        },
+        {
+          "station": 39.823,
+          "cpu": 0.5,
+          "completed": 6.3,
+          "gpu": 5.0008
+        },
+        {
+          "station": 40.158,
+          "cpu": 0.8,
+          "completed": 16,
+          "gpu": 14.2091
+        },
+        {
+          "station": 40.494,
+          "cpu": 0.8,
+          "completed": 21.9,
+          "gpu": 16.1152
+        },
+        {
+          "station": 40.832,
+          "cpu": 0.7,
+          "completed": 15,
+          "gpu": 8.8048
+        },
+        {
+          "station": 41.171,
+          "cpu": 0.5,
+          "completed": 6.8,
+          "gpu": 4.9958
+        },
+        {
+          "station": 41.513,
+          "cpu": 0.8,
+          "completed": 19.8,
+          "gpu": 15.5054
+        },
+        {
+          "station": 41.856,
+          "cpu": 0.7,
+          "completed": 23.5,
+          "gpu": 16.8042
+        },
+        {
+          "station": 42.2,
+          "cpu": 0.6,
+          "completed": 6.6,
+          "gpu": 5.2057
+        },
+        {
+          "station": 42.547,
+          "cpu": 0.5,
+          "completed": 6.9,
+          "gpu": 4.9553
+        },
+        {
+          "station": 42.894,
+          "cpu": 0.6,
+          "completed": 22.5,
+          "gpu": 14.9823
+        },
+        {
+          "station": 43.243,
+          "cpu": 0.7,
+          "completed": 22.5,
+          "gpu": 16.3414
+        },
+        {
+          "station": 43.593,
+          "cpu": 0.7,
+          "completed": 7,
+          "gpu": 5.4359
+        },
+        {
+          "station": 43.944,
+          "cpu": 0.5,
+          "completed": 15,
+          "gpu": 13.0801
+        },
+        {
+          "station": 44.296,
+          "cpu": 0.6,
+          "completed": 21.5,
+          "gpu": 16.385
+        },
+        {
+          "station": 44.649,
+          "cpu": 0.8,
+          "completed": 15.8,
+          "gpu": 9.0242
+        },
+        {
+          "station": 45.002,
+          "cpu": 0.6,
+          "completed": 7.1,
+          "gpu": 5.1282
+        },
+        {
+          "station": 45.356,
+          "cpu": 0.6,
+          "completed": 22.4,
+          "gpu": 14.975
+        },
+        {
+          "station": 45.71,
+          "cpu": 0.4,
+          "completed": 21.3,
+          "gpu": 16.7306
+        },
+        {
+          "station": 46.064,
+          "cpu": 0.9,
+          "completed": 7.1,
+          "gpu": 5.4473
+        },
+        {
+          "station": 46.416,
+          "cpu": 0.4,
+          "completed": 6.9,
+          "gpu": 4.9659
+        },
+        {
+          "station": 46.692,
+          "cpu": 0.7,
+          "completed": 7.2,
+          "gpu": 5.5776
+        },
+        {
+          "station": 46.844,
+          "cpu": 0.7,
+          "completed": 24.8,
+          "gpu": 15.7494
+        },
+        {
+          "station": 46.921,
+          "cpu": 0.7,
+          "completed": 21.4,
+          "gpu": 15.9779
+        }
+      ],
+      "view": [
+        3840,
+        2160
+      ],
+      "submitMS": {
+        "count": 144,
+        "p50": 1.1,
+        "p95": 1.8,
+        "max": 2
+      },
+      "completedMS": {
+        "count": 144,
+        "p50": 17.8,
+        "p95": 29.7,
+        "max": 38.6
+      },
+      "gpuMS": {
+        "count": 144,
+        "p50": 13.865,
+        "p95": 19.1439,
+        "max": 21.6496
+      }
+    }
+  ],
+  "issues": [],
+  "network": [],
+  "browser": "159.0.8154.113",
+  "gpu": {
+    "available": true,
+    "renderer": "ANGLE (AMD, AMD Radeon RX 9070 XT (0x00007550) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "version": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+    "textures": 16,
+    "samples": 8,
+    "halfFloat": true,
+    "max3d": 2048
+  }
+}

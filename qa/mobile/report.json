@@ -1,0 +1,208 @@
+{
+  "browser": "159.0.8154.113",
+  "htmlSHA256": "a337ca9402de9b1a77c6f168d93dd40c8445fde3f811f123709dd5f773392f92",
+  "offline": true,
+  "viewport": {
+    "width": 412,
+    "height": 876
+  },
+  "mobile": true,
+  "quick": false,
+  "warnings": [],
+  "errors": [],
+  "external": [],
+  "checks": [
+    "Pre-display HDR buffer has finite, unclamped highlights",
+    "All homes and lights initialized",
+    "Opening image has visible detail and limited white clipping",
+    "Touch joystick advances",
+    "Touch drag pans camera",
+    "Touch Auto walk button starts walking",
+    "Touch Auto walk button stops walking",
+    "Phone camera panel opens",
+    "30 mm and 50 mm match a 36 mm gate without changing eye position, then return to wide",
+    "No runtime, asset or shader errors",
+    "No browser or WebGL warnings",
+    "No external requests"
+  ],
+  "metrics": {
+    "opening-ui": {
+      "mean": 67.2111,
+      "blackPct": 0,
+      "whitePct": 0.0011,
+      "oneChannelHighPct": 0.0598,
+      "lumaPercentiles": [
+        10,
+        21,
+        50,
+        141,
+        216
+      ]
+    },
+    "opening": {
+      "mean": 67.7641,
+      "blackPct": 0,
+      "whitePct": 0.0006,
+      "oneChannelHighPct": 0.0477,
+      "lumaPercentiles": [
+        10,
+        23,
+        51,
+        139,
+        210
+      ]
+    },
+    "touch-turn": {
+      "mean": 44.669,
+      "blackPct": 0,
+      "whitePct": 0.0011,
+      "oneChannelHighPct": 0.0321,
+      "lumaPercentiles": [
+        8,
+        14,
+        38,
+        75,
+        182
+      ]
+    },
+    "settings-ui": {
+      "mean": 40.523,
+      "blackPct": 0,
+      "whitePct": 0.0244,
+      "oneChannelHighPct": 0.031,
+      "lumaPercentiles": [
+        11,
+        22,
+        28,
+        76,
+        211
+      ]
+    },
+    "lens-30": {
+      "mean": 77.0215,
+      "blackPct": 0,
+      "whitePct": 0.003,
+      "oneChannelHighPct": 0.0083,
+      "lumaPercentiles": [
+        16,
+        26,
+        60,
+        149,
+        210
+      ]
+    },
+    "lens-50": {
+      "mean": 80.7429,
+      "blackPct": 0,
+      "whitePct": 0.0058,
+      "oneChannelHighPct": 0.0272,
+      "lumaPercentiles": [
+        22,
+        32,
+        66,
+        153,
+        199
+      ]
+    }
+  },
+  "exposures": {},
+  "hardware": {
+    "available": true,
+    "renderer": "ANGLE (AMD, AMD Radeon RX 9070 XT (0x00007550) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "version": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+    "textures": 16,
+    "samples": 8,
+    "halfFloat": true,
+    "max3d": 2048
+  },
+  "startTimeMS": 5602,
+  "initial": {
+    "triangles": 1343082,
+    "meshes": 192,
+    "materials": 46,
+    "houses": 22,
+    "crossStreetHouses": 6,
+    "planting": {
+      "trees": {
+        "elm": 5,
+        "laurel": 4,
+        "pine": 6,
+        "holly": 2
+      },
+      "planters": 59,
+      "troughs": 7,
+      "wateringCans": 6,
+      "ivy": 8
+    },
+    "drainSections": {
+      "covered": 272,
+      "grates": 48
+    },
+    "poles": 14,
+    "emitters": 97,
+    "lampTypes": {
+      "porch": 33,
+      "window": 55,
+      "street": 7,
+      "headlight": 2
+    },
+    "busiestLightCluster": 18,
+    "exposure": 1.255859375,
+    "goal": 1.255859375,
+    "logLuminance": -4.58984375,
+    "viewport": [
+      412,
+      876
+    ],
+    "lensMM": 0,
+    "verticalFov": 83,
+    "quality": "eco",
+    "drawCalls": 427,
+    "trianglesPerFrame": 2482517,
+    "textures": 66,
+    "programs": 31,
+    "pose": {
+      "s": -0.72,
+      "x": -0.02727875051375721,
+      "lateral": 0.018,
+      "eye": 1.625,
+      "sway": 0,
+      "yaw": -0.063,
+      "pitch": 0.036,
+      "roll": 0,
+      "walking": false,
+      "guide": 0,
+      "distance": 0
+    },
+    "frameNumber": 102
+  },
+  "linear": {
+    "size": [
+      412,
+      876
+    ],
+    "maximum": 11.515625,
+    "aboveOne": 5910,
+    "invalid": 0,
+    "negative": 0,
+    "nonfinite": 0,
+    "samples": []
+  },
+  "lenses": [
+    {
+      "lens": 30,
+      "verticalFov": 61.92751306414704,
+      "longEdgeDegrees": 61.92751306414704
+    },
+    {
+      "lens": 50,
+      "verticalFov": 39.597752709049864,
+      "longEdgeDegrees": 39.597752709049864
+    },
+    {
+      "lens": 0,
+      "verticalFov": 83,
+      "longEdgeDegrees": 83.00000000000001
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "htmlSHA256": "a337ca9402de9b1a77c6f168d93dd40c8445fde3f811f123709dd5f773392f92",
+  "webgl2": true,
+  "halfFloat": true,
+  "browser": "Firefox/162.0",
+  "ms": 5616,
+  "reduced": true,
+  "steady": true,
+  "grain": 0,
+  "poses": [
+    {
+      "s": -0.72,
+      "x": -0.02727875051375721,
+      "lateral": 0.018,
+      "eye": 1.625,
+      "sway": 0,
+      "yaw": -0.063,
+      "pitch": 0.036,
+      "roll": 0,
+      "walking": false,
+      "guide": 0,
+      "distance": 0
+    },
+    {
+      "s": 21.9111279707994,
+      "x": 1.2134667922689766,
+      "lateral": -0.1239528769946674,
+      "eye": 1.625,
+      "sway": 0,
+      "yaw": -0.26122689820040534,
+      "pitch": 0.05182546123671017,
+      "roll": 0,
+      "walking": true,
+      "guide": 1,
+      "distance": 22.696049292647743
+    },
+    {
+      "s": 46.94066094012548,
+      "x": 2.611690873680581,
+      "lateral": 0.07777237524977476,
+      "eye": 1.625,
+      "sway": 0,
+      "yaw": 0.4498535519022352,
+      "pitch": -0.031545375015433155,
+      "roll": 0,
+      "walking": false,
+      "guide": 0,
+      "distance": 48.032203182837826
+    }
+  ],
+  "initial": [
+    1152,
+    648
+  ],
+  "position": {
+    "s": 46.94066094012548,
+    "x": 2.611690873680581,
+    "lateral": 0.07777237524977476,
+    "eye": 1.625,
+    "sway": 0,
+    "yaw": 0.4498535519022352,
+    "pitch": -0.031545375015433155,
+    "roll": 0,
+    "walking": false,
+    "guide": 0,
+    "distance": 48.032203182837826
+  },
+  "glError": 0,
+  "captures": [
+    {
+      "width": 1152,
+      "height": 648,
+      "deviation": 54.659498302708705,
+      "sha256": "1094834da2be68da42e23c36d41924dc6d19bc55a72610187bd071b2f2539c3c"
+    },
+    {
+      "width": 1152,
+      "height": 648,
+      "deviation": 55.770448078011846,
+      "sha256": "02a2621b975c8b197cbf7cf6e6dad00fb2c8ac9b7ed1482c9fc4b24bb4762e25"
+    },
+    {
+      "width": 1152,
+      "height": 648,
+      "deviation": 48.41099989231097,
+      "sha256": "9563714504784c04d6fb28fa8ebb2889bfe33f9cfe73f6403e9ba36835c2e6b4"
+    }
+  ],
+  "passed": true
+}

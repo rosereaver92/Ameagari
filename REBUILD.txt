@@ -1,0 +1,29 @@
+Ameagari · Release verification
+
+I extracted Ameagari.zip into a clean folder and verified all 170 SHA-256 records before installation. The four documents contained 70 relative links. All targets were present.
+
+The offline installation attempt reported ENOTCACHED for three-mesh-bvh. The locked npm installation succeeded using the registry. npm printed an install-script notice for esbuild. The local executable bundled the project without changing npm permissions.
+
+I ran npm test, npm run check:street, npm run prepare:maps and npm run build in that folder on Windows, using the supplied lighting fields. I then verified the manifest a second time. All 170 files still matched, including the rebuilt HTML. The film is a separate file.
+
+Test results from the extracted copy
+
+ℹ tests 28
+ℹ pass 28
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+
+Checks against the original folder
+
+PASS 170 file hashes matched the archive manifest.
+PASS verified the offline HTML, originals, lighting, geometry, browser reports, 4K photos, comparison page and movie measurements.
+HTML SHA-256 a337ca9402de9b1a77c6f168d93dd40c8445fde3f811f123709dd5f773392f92
+Film SHA-256 verified
+
+Download digests
+
+5b6df62df62ecf55b2a333d0d5f292d1eb8a127da1c73f5be916b86828997302  Ameagari.zip
+a337ca9402de9b1a77c6f168d93dd40c8445fde3f811f123709dd5f773392f92  dist/Ameagari.html
+40484ca2f0d7b7a11de205df8404a56f0686b98d0712e0ada719c5c9a5e1fac0  dist/Light-study.html
+98202ed260dc813fb9113fa172f381d6781d763f6a1780e18f595938e44be070  dist/Ameagari.mp4

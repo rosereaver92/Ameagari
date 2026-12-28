@@ -1,0 +1,83 @@
+{
+  "htmlSHA256": "a337ca9402de9b1a77c6f168d93dd40c8445fde3f811f123709dd5f773392f92",
+  "firefox": "Firefox/162.0",
+  "chrome": "159.0.8154.113",
+  "issues": [],
+  "samples": [
+    {
+      "time": 0,
+      "station": -0.72,
+      "pixels": 746496,
+      "chromeSHA256": "01adc6e251941ba93244233eef63b88b523d82ce029d736ef3dfcc6437fd4b37",
+      "firefoxSHA256": "1094834da2be68da42e23c36d41924dc6d19bc55a72610187bd071b2f2539c3c",
+      "meanAbsoluteLumaDelta": 0.7467670840833465,
+      "rms": 1.6186158771414152,
+      "aboveTenPct": 0.13181584362139917
+    },
+    {
+      "time": 17,
+      "station": 21.9111279707994,
+      "pixels": 746496,
+      "chromeSHA256": "1e6463e115b3b44d96b22908a7d6b33d15a1a214c39e594bdbd86fcf9519db06",
+      "firefoxSHA256": "02a2621b975c8b197cbf7cf6e6dad00fb2c8ac9b7ed1482c9fc4b24bb4762e25",
+      "meanAbsoluteLumaDelta": 0.7710698029191173,
+      "rms": 2.349140731113258,
+      "aboveTenPct": 0.2734107081618656
+    },
+    {
+      "time": 37,
+      "station": 46.94066094012548,
+      "pixels": 746496,
+      "chromeSHA256": "5d853ef02154e791d3a6de6fb6b959bc74f495df961e4610134b9c55ff3711aa",
+      "firefoxSHA256": "9563714504784c04d6fb28fa8ebb2889bfe33f9cfe73f6403e9ba36835c2e6b4",
+      "meanAbsoluteLumaDelta": 0.6029520546656104,
+      "rms": 1.3913250697955246,
+      "aboveTenPct": 0.060147676611796985
+    }
+  ],
+  "reduced": true,
+  "steady": true,
+  "grain": 0,
+  "poses": [
+    {
+      "s": -0.72,
+      "x": -0.02727875051375721,
+      "lateral": 0.018,
+      "eye": 1.625,
+      "sway": 0,
+      "yaw": -0.063,
+      "pitch": 0.036,
+      "roll": 0,
+      "walking": false,
+      "guide": 0,
+      "distance": 0
+    },
+    {
+      "s": 21.9111279707994,
+      "x": 1.2134667922689766,
+      "lateral": -0.1239528769946674,
+      "eye": 1.625,
+      "sway": 0,
+      "yaw": -0.26122689820040534,
+      "pitch": 0.05182546123671017,
+      "roll": 0,
+      "walking": true,
+      "guide": 1,
+      "distance": 22.696049292647746
+    },
+    {
+      "s": 46.94066094012548,
+      "x": 2.6116908736805815,
+      "lateral": 0.0777723752497752,
+      "eye": 1.625,
+      "sway": 0,
+      "yaw": 0.44985355190223525,
+      "pitch": -0.031545375015433155,
+      "roll": 0,
+      "walking": false,
+      "guide": 0,
+      "distance": 48.032203182837826
+    }
+  ],
+  "passed": true
+}

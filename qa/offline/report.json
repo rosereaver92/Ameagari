@@ -1,0 +1,1019 @@
+{
+  "browser": "159.0.8154.113",
+  "htmlSHA256": "a337ca9402de9b1a77c6f168d93dd40c8445fde3f811f123709dd5f773392f92",
+  "offline": true,
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "mobile": false,
+  "quick": false,
+  "warnings": [],
+  "errors": [],
+  "external": [],
+  "checks": [
+    "Pre-display HDR buffer has finite, unclamped highlights",
+    "All homes and lights initialized",
+    "Opening image has visible detail and limited white clipping",
+    "Physical W key changes distance",
+    "Pointer drag pans view",
+    "30 mm and 50 mm match a 36 mm gate without changing eye position, then return to wide",
+    "Steady camera takes effect",
+    "Space starts the guided walk",
+    "Space stops the guided walk",
+    "Photo button produces a PNG",
+    "Auto walk passes the car and ends inside the lane",
+    "Return walk clears car and stops inside opposite limit",
+    "All reference views have finite HDR radiance",
+    "Exposure responds gradually from sky to shadow",
+    "Light scattering adds to the fixed-exposure frame",
+    "Ground visibility darkens the shadows at the tyres",
+    "Practical lights contribute to the wet road view",
+    "Live reflection contributes to the fixed-exposure frame",
+    "Removing bounce darkens the fixed-exposure frame",
+    "All six effect comparisons use identical exposure within each pair",
+    "No runtime, asset or shader errors",
+    "No browser or WebGL warnings",
+    "No external requests"
+  ],
+  "metrics": {
+    "opening-ui": {
+      "mean": 55.8548,
+      "blackPct": 0,
+      "whitePct": 0.0021,
+      "oneChannelHighPct": 0.065,
+      "lumaPercentiles": [
+        9,
+        15,
+        41,
+        131,
+        218
+      ]
+    },
+    "opening": {
+      "mean": 56.6611,
+      "blackPct": 0,
+      "whitePct": 0.0021,
+      "oneChannelHighPct": 0.0569,
+      "lumaPercentiles": [
+        9,
+        15,
+        42,
+        131,
+        218
+      ]
+    },
+    "step-forward": {
+      "mean": 59.9875,
+      "blackPct": 0,
+      "whitePct": 0.0021,
+      "oneChannelHighPct": 0.0526,
+      "lumaPercentiles": [
+        9,
+        20,
+        47,
+        132,
+        214
+      ]
+    },
+    "drag-look": {
+      "mean": 41.1796,
+      "blackPct": 0,
+      "whitePct": 0.0018,
+      "oneChannelHighPct": 0.0469,
+      "lumaPercentiles": [
+        8,
+        16,
+        36,
+        63,
+        201
+      ]
+    },
+    "settings-ui": {
+      "mean": 53.9515,
+      "blackPct": 0,
+      "whitePct": 0.0056,
+      "oneChannelHighPct": 0.0648,
+      "lumaPercentiles": [
+        9,
+        15,
+        38,
+        130,
+        218
+      ]
+    },
+    "lens-30": {
+      "mean": 63.0544,
+      "blackPct": 0,
+      "whitePct": 0.0046,
+      "oneChannelHighPct": 0.0922,
+      "lumaPercentiles": [
+        9,
+        21,
+        50,
+        134,
+        211
+      ]
+    },
+    "lens-50": {
+      "mean": 65.9227,
+      "blackPct": 0,
+      "whitePct": 0.0093,
+      "oneChannelHighPct": 0.1064,
+      "lumaPercentiles": [
+        14,
+        25,
+        53,
+        127,
+        208
+      ]
+    },
+    "on-the-move": {
+      "mean": 54.2438,
+      "blackPct": 0,
+      "whitePct": 0.0025,
+      "oneChannelHighPct": 0.0254,
+      "lumaPercentiles": [
+        11,
+        18,
+        38,
+        132,
+        206
+      ]
+    },
+    "walk-01": {
+      "mean": 57.9071,
+      "blackPct": 0,
+      "whitePct": 0.0027,
+      "oneChannelHighPct": 0.0415,
+      "lumaPercentiles": [
+        10,
+        18,
+        43,
+        139,
+        207
+      ]
+    },
+    "walk-02": {
+      "mean": 60.1912,
+      "blackPct": 0,
+      "whitePct": 0.0097,
+      "oneChannelHighPct": 0.0464,
+      "lumaPercentiles": [
+        9,
+        15,
+        42,
+        139,
+        217
+      ]
+    },
+    "walk-03": {
+      "mean": 63.3778,
+      "blackPct": 0,
+      "whitePct": 0.0677,
+      "oneChannelHighPct": 0.1947,
+      "lumaPercentiles": [
+        16,
+        24,
+        46,
+        140,
+        222
+      ]
+    },
+    "walk-04": {
+      "mean": 56.9707,
+      "blackPct": 0,
+      "whitePct": 0,
+      "oneChannelHighPct": 0.041,
+      "lumaPercentiles": [
+        7,
+        16,
+        46,
+        132,
+        215
+      ]
+    },
+    "walk-05": {
+      "mean": 54.0079,
+      "blackPct": 0,
+      "whitePct": 0.0025,
+      "oneChannelHighPct": 0.0749,
+      "lumaPercentiles": [
+        7,
+        12,
+        36,
+        137,
+        222
+      ]
+    },
+    "walk-06": {
+      "mean": 54.4234,
+      "blackPct": 0,
+      "whitePct": 0.0002,
+      "oneChannelHighPct": 0.0193,
+      "lumaPercentiles": [
+        14,
+        21,
+        42,
+        107,
+        220
+      ]
+    },
+    "return-end": {
+      "mean": 49.8385,
+      "blackPct": 0,
+      "whitePct": 0.0017,
+      "oneChannelHighPct": 0.0308,
+      "lumaPercentiles": [
+        9,
+        16,
+        40,
+        100,
+        189
+      ]
+    },
+    "turn": {
+      "mean": 59.0591,
+      "blackPct": 0,
+      "whitePct": 0.003,
+      "oneChannelHighPct": 0.0092,
+      "lumaPercentiles": [
+        11,
+        19,
+        47,
+        138,
+        206
+      ]
+    },
+    "reverse": {
+      "mean": 52.0713,
+      "blackPct": 0,
+      "whitePct": 0.0061,
+      "oneChannelHighPct": 0.193,
+      "lumaPercentiles": [
+        11,
+        20,
+        43,
+        98,
+        199
+      ]
+    },
+    "left": {
+      "mean": 51.7439,
+      "blackPct": 0,
+      "whitePct": 0.0094,
+      "oneChannelHighPct": 0.0885,
+      "lumaPercentiles": [
+        12,
+        21,
+        44,
+        80,
+        217
+      ]
+    },
+    "mirror": {
+      "mean": 70.7767,
+      "blackPct": 0,
+      "whitePct": 0.0012,
+      "oneChannelHighPct": 0.0986,
+      "lumaPercentiles": [
+        13,
+        24,
+        59,
+        135,
+        220
+      ]
+    },
+    "car": {
+      "mean": 63.4675,
+      "blackPct": 0,
+      "whitePct": 0.0441,
+      "oneChannelHighPct": 0.2387,
+      "lumaPercentiles": [
+        14,
+        24,
+        53,
+        113,
+        222
+      ]
+    },
+    "rear": {
+      "mean": 51.382,
+      "blackPct": 0,
+      "whitePct": 0.002,
+      "oneChannelHighPct": 0.0351,
+      "lumaPercentiles": [
+        9,
+        23,
+        40,
+        98,
+        177
+      ]
+    },
+    "rain": {
+      "mean": 52.1651,
+      "blackPct": 0,
+      "whitePct": 0.0016,
+      "oneChannelHighPct": 0.0325,
+      "lumaPercentiles": [
+        9,
+        20,
+        40,
+        99,
+        203
+      ]
+    },
+    "curb": {
+      "mean": 47.2423,
+      "blackPct": 0,
+      "whitePct": 0,
+      "oneChannelHighPct": 0.0001,
+      "lumaPercentiles": [
+        13,
+        25,
+        45,
+        71,
+        109
+      ]
+    },
+    "sky": {
+      "mean": 65.966,
+      "blackPct": 0,
+      "whitePct": 0,
+      "oneChannelHighPct": 0.1501,
+      "lumaPercentiles": [
+        8,
+        21,
+        53,
+        129,
+        222
+      ]
+    },
+    "far": {
+      "mean": 59.5741,
+      "blackPct": 0,
+      "whitePct": 0.0013,
+      "oneChannelHighPct": 0.066,
+      "lumaPercentiles": [
+        10,
+        20,
+        44,
+        136,
+        218
+      ]
+    },
+    "road": {
+      "mean": 46.451,
+      "blackPct": 0,
+      "whitePct": 0.0032,
+      "oneChannelHighPct": 0.046,
+      "lumaPercentiles": [
+        10,
+        18,
+        39,
+        81,
+        164
+      ]
+    },
+    "home": {
+      "mean": 56.6744,
+      "blackPct": 0,
+      "whitePct": 0.002,
+      "oneChannelHighPct": 0.0557,
+      "lumaPercentiles": [
+        9,
+        15,
+        42,
+        130,
+        218
+      ]
+    },
+    "no-scattering": {
+      "mean": 54.249,
+      "blackPct": 0,
+      "whitePct": 0.002,
+      "oneChannelHighPct": 0.0552,
+      "lumaPercentiles": [
+        8,
+        15,
+        40,
+        125,
+        217
+      ]
+    },
+    "no-bounce": {
+      "mean": 55.3497,
+      "blackPct": 0,
+      "whitePct": 0.002,
+      "oneChannelHighPct": 0.0555,
+      "lumaPercentiles": [
+        8,
+        14,
+        41,
+        130,
+        217
+      ]
+    },
+    "no-reflection": {
+      "mean": 54.3456,
+      "blackPct": 0,
+      "whitePct": 0.0017,
+      "oneChannelHighPct": 0.0557,
+      "lumaPercentiles": [
+        9,
+        15,
+        40,
+        127,
+        217
+      ]
+    },
+    "dry": {
+      "mean": 56.1656,
+      "blackPct": 0,
+      "whitePct": 0.0017,
+      "oneChannelHighPct": 0.0557,
+      "lumaPercentiles": [
+        9,
+        15,
+        44,
+        127,
+        217
+      ]
+    },
+    "roughness": {
+      "mean": 75.1652,
+      "blackPct": 0,
+      "whitePct": 0.0017,
+      "oneChannelHighPct": 0.0557,
+      "lumaPercentiles": [
+        9,
+        16,
+        47,
+        202,
+        235
+      ]
+    },
+    "bounce-debug": {
+      "mean": 57.473,
+      "blackPct": 0,
+      "whitePct": 0,
+      "oneChannelHighPct": 0,
+      "lumaPercentiles": [
+        13,
+        28,
+        49,
+        94,
+        198
+      ]
+    },
+    "tyres": {
+      "mean": 63.0602,
+      "blackPct": 0,
+      "whitePct": 0.084,
+      "oneChannelHighPct": 0.0883,
+      "lumaPercentiles": [
+        14,
+        28,
+        57,
+        103,
+        179
+      ]
+    },
+    "no-contact": {
+      "mean": 64.0903,
+      "blackPct": 0,
+      "whitePct": 0.084,
+      "oneChannelHighPct": 0.0883,
+      "lumaPercentiles": [
+        14,
+        30,
+        58,
+        103,
+        179
+      ]
+    },
+    "wet-glints": {
+      "mean": 50.9947,
+      "blackPct": 0,
+      "whitePct": 0.0036,
+      "oneChannelHighPct": 0.058,
+      "lumaPercentiles": [
+        9,
+        20,
+        45,
+        86,
+        183
+      ]
+    },
+    "no-lamps": {
+      "mean": 32.6504,
+      "blackPct": 0,
+      "whitePct": 0,
+      "oneChannelHighPct": 0,
+      "lumaPercentiles": [
+        7,
+        13,
+        28,
+        55,
+        131
+      ]
+    }
+  },
+  "exposures": {
+    "walk-01": 1.61328125,
+    "walk-02": 1.5634765625,
+    "walk-03": 1.421875,
+    "walk-04": 1.6953125,
+    "walk-05": 1.81640625,
+    "walk-06": 1.65625,
+    "return-end": 1.81640625,
+    "turn": 1.5966796875,
+    "reverse": 1.708984375,
+    "left": 1.8603515625,
+    "mirror": 1.22265625,
+    "car": 1.3779296875,
+    "rear": 1.8515625,
+    "rain": 1.740234375,
+    "curb": 1.8291015625,
+    "sky": 1.251953125,
+    "far": 1.55078125,
+    "road": 1.9677734375,
+    "home": 1.640625,
+    "no-scattering": 1.640625,
+    "no-bounce": 1.640625,
+    "no-reflection": 1.640625,
+    "dry": 1.640625,
+    "roughness": 1.640625,
+    "bounce-debug": 1.4443359375,
+    "tyres": 1.3564453125,
+    "no-contact": 1.3564453125,
+    "wet-glints": 1.7978515625,
+    "no-lamps": 1.7978515625
+  },
+  "hardware": {
+    "available": true,
+    "renderer": "ANGLE (AMD, AMD Radeon RX 9070 XT (0x00007550) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "version": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+    "textures": 16,
+    "samples": 8,
+    "halfFloat": true,
+    "max3d": 2048
+  },
+  "startTimeMS": 5772,
+  "initial": {
+    "triangles": 1343082,
+    "meshes": 192,
+    "materials": 46,
+    "houses": 22,
+    "crossStreetHouses": 6,
+    "planting": {
+      "trees": {
+        "elm": 5,
+        "laurel": 4,
+        "pine": 6,
+        "holly": 2
+      },
+      "planters": 59,
+      "troughs": 7,
+      "wateringCans": 6,
+      "ivy": 8
+    },
+    "drainSections": {
+      "covered": 272,
+      "grates": 48
+    },
+    "poles": 14,
+    "emitters": 97,
+    "lampTypes": {
+      "porch": 33,
+      "window": 55,
+      "street": 7,
+      "headlight": 2
+    },
+    "busiestLightCluster": 18,
+    "exposure": 1.6396484375,
+    "goal": 1.6396484375,
+    "logLuminance": -5.3984375,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "lensMM": 0,
+    "verticalFov": 65.5,
+    "quality": "high",
+    "drawCalls": 427,
+    "trianglesPerFrame": 2481477,
+    "textures": 66,
+    "programs": 31,
+    "pose": {
+      "s": -0.72,
+      "x": -0.02727875051375721,
+      "lateral": 0.018,
+      "eye": 1.625,
+      "sway": 0,
+      "yaw": -0.063,
+      "pitch": 0.036,
+      "roll": 0,
+      "walking": false,
+      "guide": 0,
+      "distance": 0
+    },
+    "frameNumber": 105
+  },
+  "linear": {
+    "size": [
+      1920,
+      1080
+    ],
+    "maximum": 13.3671875,
+    "aboveOne": 18672,
+    "invalid": 0,
+    "negative": 0,
+    "nonfinite": 0,
+    "samples": []
+  },
+  "walked": {
+    "triangles": 1343082,
+    "meshes": 192,
+    "materials": 46,
+    "houses": 22,
+    "crossStreetHouses": 6,
+    "planting": {
+      "trees": {
+        "elm": 5,
+        "laurel": 4,
+        "pine": 6,
+        "holly": 2
+      },
+      "planters": 59,
+      "troughs": 7,
+      "wateringCans": 6,
+      "ivy": 8
+    },
+    "drainSections": {
+      "covered": 272,
+      "grates": 48
+    },
+    "poles": 14,
+    "emitters": 97,
+    "lampTypes": {
+      "porch": 33,
+      "window": 55,
+      "street": 7,
+      "headlight": 2
+    },
+    "busiestLightCluster": 18,
+    "exposure": 1.4931640625,
+    "goal": 1.49609375,
+    "logLuminance": -5.12109375,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "lensMM": 0,
+    "verticalFov": 65.5,
+    "quality": "high",
+    "drawCalls": 421,
+    "trianglesPerFrame": 2480901,
+    "textures": 66,
+    "programs": 31,
+    "pose": {
+      "s": 1.6989651197441509,
+      "x": 0.12531799095819243,
+      "lateral": 0.06020901220857666,
+      "eye": 1.6278617050792235,
+      "sway": -0.0019326818095579807,
+      "yaw": -0.06315970211909688,
+      "pitch": 0.036445700036799415,
+      "roll": -0.00032538060571971744,
+      "walking": true,
+      "guide": 0,
+      "distance": 2.4237735075800058
+    },
+    "frameNumber": 429
+  },
+  "turned": {
+    "triangles": 1343082,
+    "meshes": 192,
+    "materials": 46,
+    "houses": 22,
+    "crossStreetHouses": 6,
+    "planting": {
+      "trees": {
+        "elm": 5,
+        "laurel": 4,
+        "pine": 6,
+        "holly": 2
+      },
+      "planters": 59,
+      "troughs": 7,
+      "wateringCans": 6,
+      "ivy": 8
+    },
+    "drainSections": {
+      "covered": 272,
+      "grates": 48
+    },
+    "poles": 14,
+    "emitters": 97,
+    "lampTypes": {
+      "porch": 33,
+      "window": 55,
+      "street": 7,
+      "headlight": 2
+    },
+    "busiestLightCluster": 18,
+    "exposure": 1.6845703125,
+    "goal": 2.00390625,
+    "logLuminance": -6.01171875,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "lensMM": 0,
+    "verticalFov": 65.5,
+    "quality": "high",
+    "drawCalls": 285,
+    "trianglesPerFrame": 2177699,
+    "textures": 66,
+    "programs": 31,
+    "pose": {
+      "s": 1.701453678091891,
+      "x": 0.1254749778827779,
+      "lateral": 0.06026311432548184,
+      "eye": 1.6250122390416455,
+      "sway": -0.000008265011383518151,
+      "yaw": 0.9825307301893266,
+      "pitch": -0.18503102199794144,
+      "roll": -0.000001385299985567555,
+      "walking": false,
+      "guide": 0,
+      "distance": 2.4262670126521084
+    },
+    "frameNumber": 488
+  },
+  "lenses": [
+    {
+      "lens": 30,
+      "verticalFov": 37.29907750810282,
+      "longEdgeDegrees": 61.92751306414704
+    },
+    {
+      "lens": 50,
+      "verticalFov": 22.89519252737121,
+      "longEdgeDegrees": 39.59775270904987
+    },
+    {
+      "lens": 0,
+      "verticalFov": 65.5,
+      "longEdgeDegrees": 97.66033599855372
+    }
+  ],
+  "performance": {
+    "n": 614,
+    "medianMs": 8.30000000000291,
+    "p95Ms": 8.400000000001455,
+    "meanFps": 119.99921824613523
+  },
+  "walk-01": {
+    "s": 8.091257383064894,
+    "x": 0.46812639677976253,
+    "lateral": 0.1759043150154681,
+    "eye": 1.6175656803706295,
+    "sway": 0.0025011113641214837,
+    "yaw": -0.08567439026594652,
+    "pitch": 0.03298824280369537,
+    "roll": -0.0006704944138889562,
+    "walking": true,
+    "guide": 1,
+    "distance": 8.828278974044672
+  },
+  "walk-02": {
+    "s": 18.97788821059349,
+    "x": 0.8694285182172687,
+    "lateral": -0.08547708338788285,
+    "eye": 1.6119393653901983,
+    "sway": 0.006719187495867559,
+    "yaw": -0.14405101925558386,
+    "pitch": 0.07338329506959036,
+    "roll": 0.0031915621277084586,
+    "walking": true,
+    "guide": 1,
+    "distance": 19.742459220299683
+  },
+  "walk-03": {
+    "s": 25.1599910264094,
+    "x": 1.1362593256648732,
+    "lateral": -0.7095464022888638,
+    "eye": 1.6395699346307215,
+    "sway": -0.013741432102636668,
+    "yaw": -0.1029942537937769,
+    "pitch": 0.03562576934258895,
+    "roll": -0.0021462625134609143,
+    "walking": true,
+    "guide": 1,
+    "distance": 25.950178442884834
+  },
+  "walk-04": {
+    "s": 29.66053819037434,
+    "x": 1.4333984495693306,
+    "lateral": -1.1140736531786213,
+    "eye": 1.6376648574439963,
+    "sway": -0.014213665354357743,
+    "yaw": -0.26710758727298595,
+    "pitch": -0.03083715450876718,
+    "roll": -0.003064562946302762,
+    "walking": true,
+    "guide": 1,
+    "distance": 30.47614988085978
+  },
+  "walk-05": {
+    "s": 38.111127526565255,
+    "x": 3.1833382752097488,
+    "lateral": -0.11599144074042211,
+    "eye": 1.6408054146298225,
+    "sway": -0.009319178998272797,
+    "yaw": 0.0903075435434858,
+    "pitch": 0.06619916480172854,
+    "roll": -0.0014934897435222572,
+    "walking": true,
+    "guide": 1,
+    "distance": 39.14362477876335
+  },
+  "walk-06": {
+    "s": 46.94066094012548,
+    "x": 2.6116908736805815,
+    "lateral": 0.0777723752497752,
+    "eye": 1.62500000000004,
+    "sway": -3.230854965185378e-14,
+    "yaw": 0.4498535519064642,
+    "pitch": -0.03154537501582344,
+    "roll": -5.5580921759596816e-15,
+    "walking": false,
+    "guide": 0,
+    "distance": 48.032203182837826
+  },
+  "linearViews": {
+    "turn": {
+      "size": [
+        1920,
+        1080
+      ],
+      "maximum": 12.5390625,
+      "aboveOne": 7225,
+      "invalid": 0,
+      "negative": 0,
+      "nonfinite": 0,
+      "samples": []
+    },
+    "reverse": {
+      "size": [
+        1920,
+        1080
+      ],
+      "maximum": 13.15625,
+      "aboveOne": 11404,
+      "invalid": 0,
+      "negative": 0,
+      "nonfinite": 0,
+      "samples": []
+    },
+    "left": {
+      "size": [
+        1920,
+        1080
+      ],
+      "maximum": 13.953125,
+      "aboveOne": 10188,
+      "invalid": 0,
+      "negative": 0,
+      "nonfinite": 0,
+      "samples": []
+    },
+    "mirror": {
+      "size": [
+        1920,
+        1080
+      ],
+      "maximum": 10.90625,
+      "aboveOne": 36197,
+      "invalid": 0,
+      "negative": 0,
+      "nonfinite": 0,
+      "samples": []
+    },
+    "car": {
+      "size": [
+        1920,
+        1080
+      ],
+      "maximum": 13.9296875,
+      "aboveOne": 24158,
+      "invalid": 0,
+      "negative": 0,
+      "nonfinite": 0,
+      "samples": []
+    },
+    "rear": {
+      "size": [
+        1920,
+        1080
+      ],
+      "maximum": 13.453125,
+      "aboveOne": 2469,
+      "invalid": 0,
+      "negative": 0,
+      "nonfinite": 0,
+      "samples": []
+    },
+    "rain": {
+      "size": [
+        1920,
+        1080
+      ],
+      "maximum": 11.9140625,
+      "aboveOne": 12067,
+      "invalid": 0,
+      "negative": 0,
+      "nonfinite": 0,
+      "samples": []
+    },
+    "curb": {
+      "size": [
+        1920,
+        1080
+      ],
+      "maximum": 2.470703125,
+      "aboveOne": 107,
+      "invalid": 0,
+      "negative": 0,
+      "nonfinite": 0,
+      "samples": []
+    },
+    "sky": {
+      "size": [
+        1920,
+        1080
+      ],
+      "maximum": 13.890625,
+      "aboveOne": 34288,
+      "invalid": 0,
+      "negative": 0,
+      "nonfinite": 0,
+      "samples": []
+    },
+    "far": {
+      "size": [
+        1920,
+        1080
+      ],
+      "maximum": 13.625,
+      "aboveOne": 24561,
+      "invalid": 0,
+      "negative": 0,
+      "nonfinite": 0,
+      "samples": []
+    },
+    "road": {
+      "size": [
+        1920,
+        1080
+      ],
+      "maximum": 13.59375,
+      "aboveOne": 3555,
+      "invalid": 0,
+      "negative": 0,
+      "nonfinite": 0,
+      "samples": []
+    },
+    "home": {
+      "size": [
+        1920,
+        1080
+      ],
+      "maximum": 13.3671875,
+      "aboveOne": 18692,
+      "invalid": 0,
+      "negative": 0,
+      "nonfinite": 0,
+      "samples": []
+    }
+  },
+  "adaptation": [
+    {
+      "exposure": 1.2294921875,
+      "goal": 1.2294921875,
+      "logLuminance": -4.52734375
+    },
+    {
+      "exposure": 1.2490234375,
+      "goal": 1.921875,
+      "logLuminance": -5.8828125
+    },
+    {
+      "exposure": 1.896484375,
+      "goal": 1.921875,
+      "logLuminance": -5.8828125
+    }
+  ]
+}

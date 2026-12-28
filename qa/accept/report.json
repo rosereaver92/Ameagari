@@ -1,0 +1,76 @@
+{
+  "browser": "159.0.8154.113",
+  "viewport": {
+    "width": 1920,
+    "height": 1080
+  },
+  "checks": [
+    "Normal offline file opens with no QA hooks",
+    "Street focal length is selectable in the normal file",
+    "Reduced motion starts steady with no film grain",
+    "Water film and indirect bounce controls can be restored",
+    "Manual exposure responds to keyboard",
+    "Render resolution changes live and returns to native",
+    "Escape closes the camera panel",
+    "H hides controls",
+    "H restores controls",
+    "Full screen opens and closes",
+    "Optional Web Audio switches on and off",
+    "Click locks mouse and releasing lock restores navigation",
+    "Photo is a visible 1920 × 1080 PNG on the normal canvas",
+    "On-screen control starts the walk",
+    "Controls fade away while walking",
+    "A complete real-time walk reaches its destination",
+    "Space sets off in the return direction",
+    "Manual input interrupts the return walk",
+    "No HTTP or HTTPS requests on the full trip",
+    "No runtime, browser or WebGL errors or warnings"
+  ],
+  "errors": [],
+  "warnings": [],
+  "network": [],
+  "htmlSHA256": "a337ca9402de9b1a77c6f168d93dd40c8445fde3f811f123709dd5f773392f92",
+  "hardware": {
+    "available": true,
+    "renderer": "ANGLE (AMD, AMD Radeon RX 9070 XT (0x00007550) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "version": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+    "textures": 16,
+    "samples": 8,
+    "halfFloat": true,
+    "max3d": 2048
+  },
+  "startTimeMS": 6337,
+  "resolutions": [
+    [
+      1087,
+      611
+    ],
+    [
+      1686,
+      948
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "capture": "scene",
+  "walkSeconds": 35.995,
+  "frameIntervals": {
+    "count": 4315,
+    "p50Ms": 8.3,
+    "p95Ms": 8.5,
+    "p99Ms": 8.5,
+    "maxMs": 16.7,
+    "meanFPS": 119.89,
+    "over50ms": 0
+  }
+}

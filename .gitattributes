@@ -1,0 +1,8 @@
+# The supplied files have byte-level checksums, including their original EOLs.
+* -text
+*.bin binary
+*.hdr binary
+*.webp binary
+*.jpg binary
+*.png binary
+dist/*.html -diff

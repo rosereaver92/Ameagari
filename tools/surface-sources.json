@@ -1,0 +1,69 @@
+[
+  {
+    "label": "asphalt",
+    "id": "asphalt_04",
+    "source": "https://polyhaven.com/a/asphalt_04",
+    "maps": [
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_diff_2k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_nor_gl_2k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_arm_2k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_disp_2k.jpg"
+    ]
+  },
+  {
+    "label": "patch",
+    "id": "asphalt_02",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "maps": [
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_diff_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_nor_gl_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_arm_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_disp_1k.jpg"
+    ]
+  },
+  {
+    "label": "bark",
+    "id": "japanese_cedar_bark",
+    "source": "https://polyhaven.com/a/japanese_cedar_bark",
+    "maps": [
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_cedar_bark/japanese_cedar_bark_diff_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_cedar_bark/japanese_cedar_bark_nor_gl_1k.jpg"
+    ]
+  },
+  {
+    "label": "wood",
+    "id": "wood_planks_grey",
+    "source": "https://polyhaven.com/a/wood_planks_grey",
+    "maps": [
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_grey/wood_planks_grey_diff_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_planks_grey/wood_planks_grey_nor_gl_1k.jpg"
+    ]
+  },
+  {
+    "label": "concrete",
+    "id": "concrete_wall_004",
+    "source": "https://polyhaven.com/a/concrete_wall_004",
+    "maps": [
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_004/concrete_wall_004_diff_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_wall_004/concrete_wall_004_nor_gl_1k.jpg"
+    ]
+  },
+  {
+    "label": "plaster",
+    "id": "plastered_wall_05",
+    "source": "https://polyhaven.com/a/plastered_wall_05",
+    "maps": [
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall_05/plastered_wall_05_diff_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plastered_wall_05/plastered_wall_05_nor_gl_1k.jpg"
+    ]
+  },
+  {
+    "label": "metal",
+    "id": "metal_plate_02",
+    "source": "https://polyhaven.com/a/metal_plate_02",
+    "maps": [
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_diff_1k.jpg",
+      "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/metal_plate_02/metal_plate_02_nor_gl_1k.jpg"
+    ]
+  }
+]
